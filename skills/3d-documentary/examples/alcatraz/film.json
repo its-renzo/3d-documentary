@@ -1,0 +1,165 @@
+{
+  "title": "The Man Who Never Turned Over",
+  "asked": "Make a documentary about the decoy heads at Alcatraz",
+  "narration": [
+    "A guard walks the cellblock at night, counting heads.",
+    "[0.3]",
+    "Frank Morris is in his bunk, with the blanket pulled up.",
+    "The guard counts him, and walks on.",
+    "[0.5]",
+    "All night, Morris never turns over.",
+    "[0.8]",
+    "In the morning, he still hasn't moved.",
+    "So a guard reaches through the bars and gives him a push.",
+    "[0.5]",
+    "His head rolls off the bed, hits the floor, and the nose breaks.",
+    "[0.8]",
+    "It's a painted dummy, with real hair from the barbershop floor.",
+    "[0.5]",
+    "Frank Morris has been gone since the night before."
+  ],
+  "voice": "",
+  "pace": 1.0,
+  "tail": 2.6,
+  "captions": true,
+  "quality": "standard",
+  "plan": [
+    {
+      "shot": "row",
+      "words": "A guard walks the cellblock…",
+      "see": "a guard comes down the row, his light sliding over the bars",
+      "camera": "low by the bars, long lens, almost still",
+      "moves": "he walks, the beam turns into a cell",
+      "light": "moon through tall windows, one warm lamp far away, his flashlight",
+      "why": "we know where we are and what his job is"
+    },
+    {
+      "shot": "bunk",
+      "words": "Frank Morris is in his bunk…",
+      "see": "the light moves up a blanket to a head of dark hair",
+      "camera": "where the guard stands, at his height",
+      "moves": "the light finds the hair on 'pulled'",
+      "light": "the flashlight",
+      "why": "we check the bunk ourselves and believe it"
+    },
+    {
+      "shot": "inside",
+      "words": "The guard counts him… All night…",
+      "see": "from behind the sleeper: the guard moves on, then moonlight crawls across the bed",
+      "camera": "inside the cell, low, where he can't look from",
+      "moves": "he leaves, hours pass",
+      "light": "flashlight, then moon through the bars",
+      "why": "hours go by and nothing moves. That is the clue"
+    },
+    {
+      "shot": "push",
+      "words": "In the morning… a push",
+      "see": "a guard crouches at the bars, puts his arm through and pushes the sleeper",
+      "camera": "inside the cell now, by the bunk, where the guard cannot stand",
+      "moves": "the hand lands on 'push'",
+      "light": "morning sun through the same windows",
+      "why": "we see the push and what it does at the same time"
+    },
+    {
+      "shot": "floor",
+      "words": "His head rolls off the bed…",
+      "see": "bare floor under the bunk. A head drops in and the nose snaps off",
+      "camera": "on the floor, waiting, nearly still",
+      "moves": "it lands on 'floor'",
+      "light": "daylight through the bars, low across the floor",
+      "why": "the turn. One sound"
+    },
+    {
+      "shot": "plaster",
+      "words": "It's a painted dummy…",
+      "see": "the broken nose, white inside, then the hair, strand by strand",
+      "camera": "very close, from the nose up to the hair",
+      "moves": "only the camera",
+      "light": "the sun from the shot before, raking over the break",
+      "why": "now we can look properly"
+    },
+    {
+      "shot": "hole",
+      "words": "Frank Morris has been gone…",
+      "see": "the back wall, a vent cover leaning beside a dark hole",
+      "camera": "low, slow push towards the hole",
+      "moves": "only the camera",
+      "light": "daylight that stops at the hole",
+      "why": "the answer, and nobody in it"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Alcatraz, June 1962",
+      "by": "FBI, case history",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/alcatraz-escape",
+      "words": "On June 12, 1962, the routine early morning bed check: three convicts were not in their cells"
+    },
+    {
+      "line": "A guard walks the cellblock at night, counting heads.",
+      "by": "Federal Bureau of Prisons",
+      "url": "https://www.bop.gov/about/history/alcatraz.jsp",
+      "words": "dummy heads placed in the beds so the inmates would not be missed during nighttime counts"
+    },
+    {
+      "line": "A guard walks the cellblock at night",
+      "by": "NPR, 16 Nov 2018, the historian John Martini",
+      "url": "https://www.kuow.org/2018-11-16/fbi-re-creates-fake-heads-used-in-1962-alcatraz-prison-escape",
+      "words": "a quick inspection of a guard walking by at 3 a.m., just on his routine patrol"
+    },
+    {
+      "line": "Frank Morris is in his bunk, with the blanket pulled up. The guard counts him, and walks on.",
+      "by": "FBI, case history",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/alcatraz-escape",
+      "words": "In their beds were cleverly built dummy heads that apparently fooled the night guards"
+    },
+    {
+      "line": "Frank Morris is in his bunk, with the blanket pulled up. The guard counts him, and walks on. All night, Morris never turns over.",
+      "by": "NPR, 12 June 2012, the officer Bill Long",
+      "url": "https://www.kcur.org/2012-06-12/return-to-alcatraz-will-a-legend-end-after-50-years",
+      "words": "Everyone was in their beds. Even Long didn't realize they were dummies until morning"
+    },
+    {
+      "line": "All night, Morris never turns over.",
+      "by": "nothing new",
+      "words": "it was a dummy, so it lay still"
+    },
+    {
+      "line": "In the morning, he still hasn't moved. So a guard reaches through the bars and gives him a push. His head rolls off the bed, hits the floor, and the nose breaks.",
+      "by": "FBI, photo of the head",
+      "url": "https://www.fbi.gov/image-repository/dummy-head.jpeg/view",
+      "words": "Note the broken nose, which resulted when the head rolled off the bed and struck the floor after a guard reached through the bars and pushed it"
+    },
+    {
+      "line": "In the morning, he still hasn't moved. So a guard reaches through the bars and gives him a push. His head rolls off the bed, hits the floor",
+      "by": "NPR, 12 June 2012, the officer Bill Long",
+      "url": "https://www.kcur.org/2012-06-12/return-to-alcatraz-will-a-legend-end-after-50-years",
+      "words": "I reach my left hand in through the bars and hit the pillow and hollered, Get up for count! Bam! The head flopped off on the floor"
+    },
+    {
+      "line": "It's a painted dummy, with real hair",
+      "by": "FBI, case history",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/alcatraz-escape",
+      "words": "dummy heads made of plaster, flesh-tone paint, and real human hair"
+    },
+    {
+      "line": "with real hair from the barbershop floor.",
+      "by": "National Park Service, museum page",
+      "url": "https://www.nps.gov/museum/exhibits/alca/escapes.html",
+      "words": "human hair from the floor of the barbershop"
+    },
+    {
+      "line": "Frank Morris has been gone since the night before.",
+      "by": "National Park Service, museum page",
+      "url": "https://www.nps.gov/museum/exhibits/alca/escapes.html",
+      "words": "On the night of June 11, they placed the dummy heads in their cots"
+    },
+    {
+      "line": "Frank Morris has been gone since the night before.",
+      "by": "FBI, case history",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/alcatraz-escape",
+      "words": "On June 12, 1962, the routine early morning bed check: three convicts were not in their cells"
+    }
+  ],
+  "invented": "The guard's walk and his flashlight, the furniture, the colours and the way the light falls. The guards and the dummy's face are not portraits: the guards are free models in a plain uniform of today, and the dummy is the head of a free model, painted. One FBI page says the heads were plaster and another says cement, so the film doesn't say."
+}
