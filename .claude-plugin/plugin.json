@@ -1,0 +1,9 @@
+{
+  "name": "3d-documentary",
+  "version": "1.0.0",
+  "description": "Type a true story, get a finished 30-second 3D documentary film. Claude researches it, writes it, builds it in Blender and films it.",
+  "author": {
+    "name": "It's Renzo"
+  },
+  "license": "MIT"
+}

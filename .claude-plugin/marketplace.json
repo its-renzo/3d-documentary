@@ -1,0 +1,14 @@
+{
+  "name": "its-renzo",
+  "description": "Free Claude skills from It's Renzo",
+  "owner": {
+    "name": "It's Renzo"
+  },
+  "plugins": [
+    {
+      "name": "3d-documentary",
+      "source": "./",
+      "description": "Type a true story, get a finished 30-second 3D documentary film. Claude researches it, writes it, builds it in Blender and films it."
+    }
+  ]
+}
