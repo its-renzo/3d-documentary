@@ -1,0 +1,3986 @@
+{
+ "commit": "0943055db6ec570bcef9f2c8b41c9e5467c808f9",
+ "people": {
+  "business_female_01": [
+   "Avatars/Professions/Business_Female_01/Export/Business_Female_01.fbx",
+   [
+    "f014_body_color.tga",
+    "f014_body_normal.tga",
+    "f014_head_color.tga",
+    "f014_head_normal.tga",
+    "f014_opacity_color.tga"
+   ],
+   "woman, dark trouser suit, white blouse, short dark hair"
+  ],
+  "business_female_02": [
+   "Avatars/Professions/Business_Female_02/Export/Business_Female_02.fbx",
+   [
+    "f015_body_color.tga",
+    "f015_body_normal.tga",
+    "f015_glasses_normal.tga",
+    "f015_glasses_opacity_color.tga",
+    "f015_head_color.tga",
+    "f015_head_normal.tga",
+    "f015_opacity_color.tga"
+   ],
+   "older woman, red-brown jacket, dark trousers, grey hair, glasses"
+  ],
+  "business_female_03": [
+   "Avatars/Professions/Business_Female_03/Export/Business_Female_03.fbx",
+   [
+    "f016_body_color.tga",
+    "f016_body_normal.tga",
+    "f016_head_color.tga",
+    "f016_head_normal.tga",
+    "f016_opacity_color.tga"
+   ],
+   "woman, beige-brown suit with a skirt, dark hair, good for the 1940s to 1960s"
+  ],
+  "business_female_04": [
+   "Avatars/Professions/Business_Female_04/Export/Business_Female_04.fbx",
+   [
+    "f020_body_color.tga",
+    "f020_body_normal.tga",
+    "f020_head_color.tga",
+    "f020_head_normal.tga",
+    "f020_opacity_color.tga"
+   ],
+   "woman, pinstripe trouser suit, hair tied back"
+  ],
+  "business_male_01": [
+   "Avatars/Professions/Business_Male_01/Export/Business_Male_01.fbx",
+   [
+    "m005_body_color.tga",
+    "m005_body_normal.tga",
+    "m005_head_color.tga",
+    "m005_head_normal.tga",
+    "m005_opacity_color.tga"
+   ],
+   "man, black suit, red tie, brown hair"
+  ],
+  "business_male_02": [
+   "Avatars/Professions/Business_Male_02/Export/Business_Male_02.fbx",
+   [
+    "m008_body_color.tga",
+    "m008_body_normal.tga",
+    "m008_head_color.tga",
+    "m008_head_normal.tga",
+    "m008_opacity_color.tga"
+   ],
+   "man, navy suit, dark tie, black hair"
+  ],
+  "business_male_03": [
+   "Avatars/Professions/Business_Male_03/Export/Business_Male_03.fbx",
+   [
+    "m020_body_color.tga",
+    "m020_body_normal.tga",
+    "m020_head_color.tga",
+    "m020_head_normal.tga",
+    "m020_opacity_color.tga"
+   ],
+   "man, charcoal suit, pale tie, dark parted hair, good for the 1920s to 1960s"
+  ],
+  "business_male_04": [
+   "Avatars/Professions/Business_Male_04/Export/Business_Male_04.fbx",
+   [
+    "m015_body_color.tga",
+    "m015_body_normal.tga",
+    "m015_head_color.tga",
+    "m015_head_normal.tga"
+   ],
+   "bald older man, dark waistcoat, grey shirt, good for a barman, a shopkeeper or a workman of the past"
+  ],
+  "business_male_05": [
+   "Avatars/Professions/Business_Male_05/Export/Business_Male_05.fbx",
+   [
+    "m016_body_color.tga",
+    "m016_body_normal.tga",
+    "m016_head_color.tga",
+    "m016_head_normal.tga"
+   ],
+   "man, dark checked suit, purple shirt, very short hair"
+  ],
+  "business_male_06": [
+   "Avatars/Professions/Business_Male_06/Export/Business_Male_06.fbx",
+   [
+    "m025_body_color.tga",
+    "m025_body_normal.tga",
+    "m025_head_color.tga",
+    "m025_head_normal.tga"
+   ],
+   "man, white shirt, black trousers, waiter, clerk"
+  ],
+  "business_male_07": [
+   "Avatars/Professions/Business_Male_07/Export/Business_Male_07.fbx",
+   [
+    "m018_body_color.tga",
+    "m018_body_normal.tga",
+    "m018_head_color.tga",
+    "m018_head_normal.tga"
+   ],
+   "heavy bald man, white shirt, striped tie, jeans"
+  ],
+  "chef_female_01": [
+   "Avatars/Professions/Chef_Female_01/Export/Chef_Female_01.fbx",
+   [
+    "f110_body_color.tga",
+    "f110_body_normal.tga",
+    "f110_head_color_a.tga",
+    "f110_head_normal_a.tga"
+   ],
+   "cook, white jacket, long white apron, cap"
+  ],
+  "construction_female_01": [
+   "Avatars/Professions/Construction_Female_01/Export/Construction_Female_01.fbx",
+   [
+    "f101_body_color.tga",
+    "f101_body_normal.tga",
+    "f101_head_color.tga",
+    "f101_head_normal.tga",
+    "f101_helmet_color.tga",
+    "f101_helmet_normal.tga"
+   ],
+   "builder, woman, yellow vest, white helmet, blue overalls"
+  ],
+  "construction_male_01": [
+   "Avatars/Professions/Construction_Male_01/Export/Construction_Male_01.fbx",
+   [
+    "m111_body_color.tga",
+    "m111_body_normal.tga",
+    "m111_head_color.tga",
+    "m111_head_normal.tga",
+    "m111_helmet_color.tga",
+    "m111_helmet_normal.tga",
+    "m111_opacity_color.tga",
+    "m111_opacity_normal.tga",
+    "m111_tools_color.tga",
+    "m111_tools_normal.tga"
+   ],
+   "builder, checked shirt, helmet with visor, tool belt, jeans"
+  ],
+  "construction_male_02": [
+   "Avatars/Professions/Construction_Male_02/Export/Construction_Male_02.fbx",
+   [
+    "m101_body_color.tga",
+    "m101_body_normal.tga",
+    "m101_head_color.tga",
+    "m101_head_normal.tga",
+    "m101_helmet_color.tga",
+    "m101_helmet_normal.tga"
+   ],
+   "older worker, blue overalls, white helmet, factory, engineer"
+  ],
+  "construction_male_03": [
+   "Avatars/Professions/Construction_Male_03/Export/Construction_Male_03.fbx",
+   [
+    "m102_body_color.tga",
+    "m102_body_normal.tga",
+    "m102_head_color.tga",
+    "m102_head_normal.tga",
+    "m102_helmet_color.tga",
+    "m102_helmet_normal.tga",
+    "m102_tools_color.tga",
+    "m102_tools_normal.tga"
+   ],
+   "worker, blue overalls, white helmet, tool belt"
+  ],
+  "construction_male_04": [
+   "Avatars/Professions/Construction_Male_04/Export/Construction_Male_04.fbx",
+   [
+    "m103_body_color.tga",
+    "m103_body_normal.tga",
+    "m103_head_color.tga",
+    "m103_head_normal.tga",
+    "m103_helmet_color.tga",
+    "m103_helmet_normal.tga",
+    "m103_tools_color.tga",
+    "m103_tools_normal.tga"
+   ],
+   "worker, white shirt, blue dungarees, white helmet, tool belt"
+  ],
+  "construction_male_05": [
+   "Avatars/Professions/Construction_Male_05/Export/Construction_Male_05.fbx",
+   [
+    "m104_body_color.tga",
+    "m104_body_normal.tga",
+    "m104_head_color.tga",
+    "m104_head_normal.tga",
+    "m104_helmet_color.tga",
+    "m104_helmet_normal.tga"
+   ],
+   "worker, blue overalls, white helmet"
+  ],
+  "construction_male_06": [
+   "Avatars/Professions/Construction_Male_06/Export/Construction_Male_06.fbx",
+   [
+    "m105_body_color.tga",
+    "m105_body_normal.tga",
+    "m105_head_color.tga",
+    "m105_head_normal.tga",
+    "m105_helmet_color.tga",
+    "m105_helmet_normal.tga",
+    "m105_tools_color.tga",
+    "m105_tools_normal.tga"
+   ],
+   "worker, blue overalls, white helmet, tool belt"
+  ],
+  "construction_male_07": [
+   "Avatars/Professions/Construction_Male_07/Export/Construction_Male_07.fbx",
+   [
+    "m107_body_color.tga",
+    "m107_body_normal.tga",
+    "m107_head_color.tga",
+    "m107_head_normal.tga",
+    "m107_helmet_color.tga",
+    "m107_helmet_normal.tga"
+   ],
+   "worker, orange vest, orange helmet, rail, road"
+  ],
+  "construction_male_08": [
+   "Avatars/Professions/Construction_Male_08/Export/Construction_Male_08.fbx",
+   [
+    "m108_body_color.tga",
+    "m108_body_normal.tga",
+    "m108_head_color.tga",
+    "m108_head_normal.tga",
+    "m108_helmet_color.tga",
+    "m108_helmet_normal.tga"
+   ],
+   "worker, yellow vest, white helmet, radio"
+  ],
+  "delivery_male_01": [
+   "Avatars/Professions/Delivery_Male_01/Export/Delivery_Male_01.fbx",
+   [
+    "m112_body_color.tga",
+    "m112_body_normal.tga",
+    "m112_head_color.tga",
+    "m112_head_normal.tga"
+   ],
+   "bearded man, red checked shirt, jeans, boots, woolly hat, lumberjack"
+  ],
+  "female_adult_01": [
+   "Avatars/Adults/Female_Adult_01/Export/Female_Adult_01.fbx",
+   [
+    "f001_body_color.tga",
+    "f001_body_normal.tga",
+    "f001_head_color.tga",
+    "f001_head_normal.tga",
+    "f001_head_normal_wrinkle.tga",
+    "f001_opacity_color.tga"
+   ],
+   "young woman, pink shirt, jeans, blonde ponytail"
+  ],
+  "female_adult_02": [
+   "Avatars/Adults/Female_Adult_02/Export/Female_Adult_02.fbx",
+   [
+    "f002_body_color.tga",
+    "f002_body_normal.tga",
+    "f002_head_color.tga",
+    "f002_head_normal.tga",
+    "f002_opacity_color.tga"
+   ],
+   "woman, white jumper, denim skirt, hair tied back"
+  ],
+  "female_adult_03": [
+   "Avatars/Adults/Female_Adult_03/Export/Female_Adult_03.fbx",
+   [
+    "f003_body_color.tga",
+    "f003_body_normal.tga",
+    "f003_head_color.tga",
+    "f003_head_normal.tga",
+    "f003_opacity_color.tga"
+   ],
+   "woman, purple top, dark trousers, black bob"
+  ],
+  "female_adult_04": [
+   "Avatars/Adults/Female_Adult_04/Export/Female_Adult_04.fbx",
+   [
+    "f004_body_color.tga",
+    "f004_body_normal.tga",
+    "f004_head_color.tga",
+    "f004_head_normal.tga",
+    "f004_opacity_color.tga"
+   ],
+   "woman, brown leather jacket, cargo trousers, boots, blonde"
+  ],
+  "female_adult_05": [
+   "Avatars/Adults/Female_Adult_05/Export/Female_Adult_05.fbx",
+   [
+    "f005_body_color.tga",
+    "f005_body_normal.tga",
+    "f005_head_color.tga",
+    "f005_head_normal.tga",
+    "f005_opacity_color.tga"
+   ],
+   "woman, pink jacket, jeans, black hair"
+  ],
+  "female_adult_06": [
+   "Avatars/Adults/Female_Adult_06/Export/Female_Adult_06.fbx",
+   [
+    "f202_body_color.tga",
+    "f202_body_normal.tga",
+    "f202_head_color.tga",
+    "f202_head_normal.tga",
+    "f202_opacity_color.tga"
+   ],
+   "woman, white headscarf, long olive dress"
+  ],
+  "female_adult_07": [
+   "Avatars/Adults/Female_Adult_07/Export/Female_Adult_07.fbx",
+   [
+    "f007_body_color.tga",
+    "f007_body_normal.tga",
+    "f007_head_color.tga",
+    "f007_head_normal.tga",
+    "f007_opacity_color.tga"
+   ],
+   "woman, brown jacket, jeans, boots"
+  ],
+  "female_adult_08": [
+   "Avatars/Adults/Female_Adult_08/Export/Female_Adult_08.fbx",
+   [
+    "f008_body_color.tga",
+    "f008_body_normal.tga",
+    "f008_head_color.tga",
+    "f008_head_normal.tga",
+    "f008_opacity_color.tga"
+   ],
+   "young woman, grey T-shirt, jeans, long dark hair"
+  ],
+  "female_adult_09": [
+   "Avatars/Adults/Female_Adult_09/Export/Female_Adult_09.fbx",
+   [
+    "f009_body_color.tga",
+    "f009_body_normal.tga",
+    "f009_head_color.tga",
+    "f009_head_normal.tga",
+    "f009_opacity_color.tga"
+   ],
+   "woman, long brown cardigan, dark trousers, hair tied back"
+  ],
+  "female_adult_10": [
+   "Avatars/Adults/Female_Adult_10/Export/Female_Adult_10.fbx",
+   [
+    "f201_body_color.tga",
+    "f201_body_normal.tga",
+    "f201_head_color.tga",
+    "f201_head_normal.tga",
+    "f201_opacity_color.tga"
+   ],
+   "woman, black abaya and veil"
+  ],
+  "female_adult_11": [
+   "Avatars/Adults/Female_Adult_11/Export/Female_Adult_11.fbx",
+   [
+    "f011_body_color.tga",
+    "f011_body_normal.tga",
+    "f011_head_color.tga",
+    "f011_head_normal.tga",
+    "f011_opacity_color.tga"
+   ],
+   "woman, brown dress, belt, boots, black hair up"
+  ],
+  "female_adult_12": [
+   "Avatars/Adults/Female_Adult_12/Export/Female_Adult_12.fbx",
+   [
+    "f012_body_color.tga",
+    "f012_body_normal.tga",
+    "f012_head_color.tga",
+    "f012_head_normal.tga",
+    "f012_opacity_color.tga"
+   ],
+   "teenage girl, dark hooded jacket, denim shorts, trainers"
+  ],
+  "female_adult_13": [
+   "Avatars/Adults/Female_Adult_13/Export/Female_Adult_13.fbx",
+   [
+    "f019_body_color.tga",
+    "f019_body_normal.tga",
+    "f019_head_color.tga",
+    "f019_head_normal.tga",
+    "f019_opacity_color.tga"
+   ],
+   "woman, waistcoat, T-shirt, jeans, short blonde hair"
+  ],
+  "female_adult_14": [
+   "Avatars/Adults/Female_Adult_14/Export/Female_Adult_14.fbx",
+   [
+    "f017_body_color.tga",
+    "f017_body_normal.tga",
+    "f017_head_color.tga",
+    "f017_head_normal.tga",
+    "f017_opacity_color.tga"
+   ],
+   "woman, beige cardigan, dark jeans, brown bob"
+  ],
+  "female_adult_15": [
+   "Avatars/Adults/Female_Adult_15/Export/Female_Adult_15.fbx",
+   [
+    "f018_body_color.tga",
+    "f018_body_normal.tga",
+    "f018_head_color.tga",
+    "f018_head_normal.tga",
+    "f018_opacity_color.tga"
+   ],
+   "woman, blue blouse, black skirt, boots, long brown hair"
+  ],
+  "female_adult_16": [
+   "Avatars/Adults/Female_Adult_16/Export/Female_Adult_16.fbx",
+   [
+    "f204_color.tga",
+    "f204_normal.tga"
+   ],
+   "woman, blue burqa"
+  ],
+  "female_adult_17": [
+   "Avatars/Adults/Female_Adult_17/Export/Female_Adult_17.fbx",
+   [
+    "f006_body_color.tga",
+    "f006_body_normal.tga",
+    "f006_head_color.tga",
+    "f006_head_normal.tga",
+    "f006_opacity_color.tga"
+   ],
+   "young woman, green T-shirt, pale jeans, blonde hair up"
+  ],
+  "female_child_01": [
+   "Avatars/Children/Female_Child_01/Export/Female_Child_01.fbx",
+   [
+    "cf001_body_color.tga",
+    "cf001_body_normal.tga",
+    "cf001_head_color.tga",
+    "cf001_head_normal.tga"
+   ],
+   "girl, child, pink T-shirt, jeans, blonde ponytail"
+  ],
+  "female_child_02": [
+   "Avatars/Children/Female_Child_02/Export/Female_Child_02.fbx",
+   [
+    "cf011_body_color.tga",
+    "cf011_body_normal.tga",
+    "cf011_head_color.tga",
+    "cf011_head_normal.tga"
+   ],
+   "girl, child, red headscarf, long green tunic"
+  ],
+  "female_party_02": [
+   "Avatars/Adults/Female_Party_02/Export/Female_Party_02.fbx",
+   [
+    "f022_body_color.tga",
+    "f022_body_normal.tga",
+    "f022_head_color.tga",
+    "f022_head_normal.tga",
+    "f022_opacity_color.tga"
+   ],
+   "woman, short dark dress, curly dark hair, party"
+  ],
+  "fire_female_01": [
+   "Avatars/Professions/Fire_Female_01/Export/Fire_Female_01.fbx",
+   [
+    "m131_body_color.tga",
+    "m131_body_normal.tga",
+    "m131_flashlight_color.tga",
+    "m131_flashlight_normal.tga",
+    "m131_head_color.tga",
+    "m131_head_normal.tga",
+    "m131_helmet_color.tga",
+    "m131_helmet_normal.tga",
+    "m131_mask_color.tga",
+    "m131_mask_normal.tga",
+    "m131_opacity_color.tga",
+    "m131_opacity_normal.tga"
+   ],
+   "firefighter, woman, brown coat, helmet, breathing mask"
+  ],
+  "fire_female_02": [
+   "Avatars/Professions/Fire_Female_02/Export/Fire_Female_02.fbx",
+   [
+    "m133_body_color.tga",
+    "m133_body_normal.tga",
+    "m133_flashlight_color.tga",
+    "m133_flashlight_normal.tga",
+    "m133_head_color.tga",
+    "m133_head_normal.tga",
+    "m133_helmet_color.tga",
+    "m133_helmet_normal.tga",
+    "m133_mask_color.tga",
+    "m133_mask_normal.tga",
+    "m133_opacity_color.tga",
+    "m133_opacity_normal.tga"
+   ],
+   "firefighter, woman, yellow coat, helmet, breathing mask"
+  ],
+  "fire_female_03": [
+   "Avatars/Professions/Fire_Female_03/Export/Fire_Female_03.fbx",
+   [
+    "m137_body_color.tga",
+    "m137_body_normal.tga",
+    "m137_flashlight_color.tga",
+    "m137_flashlight_normal.tga",
+    "m137_head_color.tga",
+    "m137_head_normal.tga",
+    "m137_helmet_color.tga",
+    "m137_helmet_normal.tga",
+    "m137_mask_color.tga",
+    "m137_mask_normal.tga",
+    "m137_opacity_color.tga",
+    "m137_opacity_normal.tga"
+   ],
+   "firefighter, woman, dark blue coat, white helmet, breathing mask"
+  ],
+  "fire_male_01": [
+   "Avatars/Professions/Fire_Male_01/Export/Fire_Male_01.fbx",
+   [
+    "m138_body_color.tga",
+    "m138_body_normal.tga",
+    "m138_head_color.tga",
+    "m138_head_normal.tga",
+    "m138_helmet_color.tga",
+    "m138_helmet_normal.tga"
+   ],
+   "firefighter, dark blue coat, yellow helmet"
+  ],
+  "fire_male_02": [
+   "Avatars/Professions/Fire_Male_02/Export/Fire_Male_02.fbx",
+   [
+    "m132_body_color.tga",
+    "m132_body_normal.tga",
+    "m132_head_color.tga",
+    "m132_head_normal.tga",
+    "m132_helmet_color.tga",
+    "m132_helmet_normal.tga",
+    "m132_opacity_color.tga",
+    "m132_opacity_normal.tga"
+   ],
+   "firefighter, yellow coat, helmet with visor"
+  ],
+  "fire_male_03": [
+   "Avatars/Professions/Fire_Male_03/Export/Fire_Male_03.fbx",
+   [
+    "m134_body_color.tga",
+    "m134_body_normal.tga",
+    "m134_head_color.tga",
+    "m134_head_normal.tga",
+    "m134_helmet_color.tga",
+    "m134_helmet_normal.tga"
+   ],
+   "firefighter, brown coat, white helmet"
+  ],
+  "fire_male_04": [
+   "Avatars/Professions/Fire_Male_04/Export/Fire_Male_04.fbx",
+   [
+    "m135_body_color.tga",
+    "m135_body_normal.tga",
+    "m135_flashlight_color.tga",
+    "m135_flashlight_normal.tga",
+    "m135_head_color.tga",
+    "m135_head_normal.tga",
+    "m135_helmet_color.tga",
+    "m135_helmet_normal.tga",
+    "m135_mask_color.tga",
+    "m135_mask_normal.tga",
+    "m135_opacity_color.tga",
+    "m135_opacity_normal.tga"
+   ],
+   "firefighter, brown coat, white helmet, breathing mask"
+  ],
+  "fire_male_05": [
+   "Avatars/Professions/Fire_Male_05/Export/Fire_Male_05.fbx",
+   [
+    "m136_body_color.tga",
+    "m136_body_normal.tga",
+    "m136_head_color.tga",
+    "m136_head_normal.tga",
+    "m136_helmet_color.tga",
+    "m136_helmet_normal.tga",
+    "m136_opacity_color.tga",
+    "m136_opacity_normal.tga"
+   ],
+   "firefighter, dark blue coat, helmet with visor"
+  ],
+  "fire_male_06": [
+   "Avatars/Professions/Fire_Male_06/Export/Fire_Male_06.fbx",
+   [
+    "m130_body_color.tga",
+    "m130_body_normal.tga",
+    "m130_head_color.tga",
+    "m130_head_normal.tga",
+    "m130_helmet_color.tga",
+    "m130_helmet_normal.tga"
+   ],
+   "firefighter, brown coat, dark leather helmet"
+  ],
+  "fire_male_07": [
+   "Avatars/Professions/Fire_Male_07/Export/Fire_Male_07.fbx",
+   [
+    "m139_body_color.tga",
+    "m139_body_normal.tga",
+    "m139_flashlight_color.tga",
+    "m139_flashlight_normal.tga",
+    "m139_head_color.tga",
+    "m139_head_normal.tga",
+    "m139_helmet_color.tga",
+    "m139_helmet_normal.tga",
+    "m139_mask_color.tga",
+    "m139_mask_normal.tga",
+    "m139_opacity_color.tga",
+    "m139_opacity_normal.tga"
+   ],
+   "firefighter, dark blue coat, yellow helmet, breathing mask"
+  ],
+  "gardener_male_01": [
+   "Avatars/Professions/Gardener_Male_01/Export/Gardener_Male_01.fbx",
+   [
+    "m106_body_color.tga",
+    "m106_body_normal.tga",
+    "m106_head_color.tga",
+    "m106_head_normal.tga",
+    "m106_opacity_color.tga"
+   ],
+   "older bearded man, brown work suit, gloves, rubber boots, gardener, farmer, fisherman"
+  ],
+  "male_adult_01": [
+   "Avatars/Adults/Male_Adult_01/Export/Male_Adult_01.fbx",
+   [
+    "m002_body_color.tga",
+    "m002_body_normal.tga",
+    "m002_head_color.tga",
+    "m002_head_normal.tga",
+    "m002_opacity_color.tga"
+   ],
+   "young man, striped polo shirt, shorts"
+  ],
+  "male_adult_02": [
+   "Avatars/Adults/Male_Adult_02/Export/Male_Adult_02.fbx",
+   [
+    "m003_body_color.tga",
+    "m003_body_normal.tga",
+    "m003_head_color.tga",
+    "m003_head_normal - wr.tga",
+    "m003_head_normal.tga",
+    "m003_opacity_color.tga"
+   ],
+   "man, beige jumper, dark trousers, black hair, good for the 1950s"
+  ],
+  "male_adult_03": [
+   "Avatars/Adults/Male_Adult_03/Export/Male_Adult_03.fbx",
+   [
+    "m004_body_color.tga",
+    "m004_body_normal.tga",
+    "m004_head_color.tga",
+    "m004_head_normal.tga",
+    "m004_opacity_color.tga"
+   ],
+   "older man, grey tweed jacket, dark red shirt, grey hair, professor"
+  ],
+  "male_adult_04": [
+   "Avatars/Adults/Male_Adult_04/Export/Male_Adult_04.fbx",
+   [
+    "m006_body_color.tga",
+    "m006_body_normal.tga",
+    "m006_head_color.tga",
+    "m006_head_normal.tga",
+    "m006_opacity_color.tga"
+   ],
+   "young man, dark hooded jacket, afro"
+  ],
+  "male_adult_05": [
+   "Avatars/Adults/Male_Adult_05/Export/Male_Adult_05.fbx",
+   [
+    "m009_body_color.tga",
+    "m009_body_normal.tga",
+    "m009_head_color.tga",
+    "m009_head_normal.tga",
+    "m009_opacity_color.tga"
+   ],
+   "older man with a beard, beige waistcoat, green jumper, hunter, farmer"
+  ],
+  "male_adult_06": [
+   "Avatars/Adults/Male_Adult_06/Export/Male_Adult_06.fbx",
+   [
+    "m011_body_color.tga",
+    "m011_body_normal.tga",
+    "m011_head_color.tga",
+    "m011_head_normal.tga",
+    "m011_opacity_color.tga"
+   ],
+   "young man, red long-sleeved shirt, jeans"
+  ],
+  "male_adult_07": [
+   "Avatars/Adults/Male_Adult_07/Export/Male_Adult_07.fbx",
+   [
+    "m013_body_color.tga",
+    "m013_body_normal.tga",
+    "m013_head_color.tga",
+    "m013_head_normal.tga",
+    "m013_opacity_color.tga"
+   ],
+   "man, dark jacket, rust-red shirt, jeans, stubble"
+  ],
+  "male_adult_08": [
+   "Avatars/Adults/Male_Adult_08/Export/Male_Adult_08.fbx",
+   [
+    "m014_body_color.tga",
+    "m014_body_normal.tga",
+    "m014_head_color.tga",
+    "m014_head_normal.tga",
+    "m014_opacity_color.tga"
+   ],
+   "broad man, pale blue shirt, dark trousers, prisoner, clerk"
+  ],
+  "male_adult_09": [
+   "Avatars/Adults/Male_Adult_09/Export/Male_Adult_09.fbx",
+   [
+    "m017_body_color.tga",
+    "m017_body_normal.tga",
+    "m017_head_color.tga",
+    "m017_head_normal.tga",
+    "m017_opacity_color.tga"
+   ],
+   "man, black T-shirt, jeans, long dark hair"
+  ],
+  "male_adult_10": [
+   "Avatars/Adults/Male_Adult_10/Export/Male_Adult_10.fbx",
+   [
+    "m024_body_color.tga",
+    "m024_body_normal.tga",
+    "m024_head_color.tga",
+    "m024_head_normal.tga",
+    "m024_opacity_color.tga"
+   ],
+   "young man, red track jacket, dark trousers"
+  ],
+  "male_adult_11": [
+   "Avatars/Adults/Male_Adult_11/Export/Male_Adult_11.fbx",
+   [
+    "m001_body_color.tga",
+    "m001_body_normal.tga",
+    "m001_head_color.tga",
+    "m001_head_normal.tga"
+   ],
+   "man, dark short-sleeved shirt, jeans"
+  ],
+  "male_adult_12": [
+   "Avatars/Adults/Male_Adult_12/Export/Male_Adult_12.fbx",
+   [
+    "m007_body_color.tga",
+    "m007_body_normal.tga",
+    "m007_head_color.tga",
+    "m007_head_normal.tga"
+   ],
+   "man, denim jacket, white T-shirt, jeans"
+  ],
+  "male_adult_13": [
+   "Avatars/Adults/Male_Adult_13/Export/Male_Adult_13.fbx",
+   [
+    "m010_body_color.tga",
+    "m010_body_normal.tga",
+    "m010_head_color.tga",
+    "m010_head_normal.tga"
+   ],
+   "balding man, patterned cardigan, jeans"
+  ],
+  "male_adult_14": [
+   "Avatars/Adults/Male_Adult_14/Export/Male_Adult_14.fbx",
+   [
+    "m012_body_color.tga",
+    "m012_body_normal.tga",
+    "m012_head_color.tga",
+    "m012_head_normal.tga"
+   ],
+   "older balding man, grey shirt, khaki trousers"
+  ],
+  "male_adult_15": [
+   "Avatars/Adults/Male_Adult_15/Export/Male_Adult_15.fbx",
+   [
+    "m204_body_color.tga",
+    "m204_body_normal.tga",
+    "m204_head_color.tga",
+    "m204_head_normal.tga"
+   ],
+   "bearded man, long white robe, embroidered cap"
+  ],
+  "male_adult_16": [
+   "Avatars/Adults/Male_Adult_16/Export/Male_Adult_16.fbx",
+   [
+    "m019_body_color.tga",
+    "m019_body_normal.tga",
+    "m019_head_color.tga",
+    "m019_head_normal.tga"
+   ],
+   "young man, blue T-shirt, jeans, blond"
+  ],
+  "male_adult_17": [
+   "Avatars/Adults/Male_Adult_17/Export/Male_Adult_17.fbx",
+   [
+    "m022_body_color.tga",
+    "m022_body_normal.tga",
+    "m022_head_color.tga",
+    "m022_head_normal.tga"
+   ],
+   "young man, blue and white track jacket, jeans"
+  ],
+  "male_adult_18": [
+   "Avatars/Adults/Male_Adult_18/Export/Male_Adult_18.fbx",
+   [
+    "m023_body_color.tga",
+    "m023_body_normal.tga",
+    "m023_head_color.tga",
+    "m023_head_normal.tga"
+   ],
+   "young man, grey hooded jumper, hood up"
+  ],
+  "male_adult_19": [
+   "Avatars/Adults/Male_Adult_19/Export/Male_Adult_19.fbx",
+   [
+    "m250_body_color.tga",
+    "m250_body_normal.tga",
+    "m250_head_color.tga",
+    "m250_head_normal.tga",
+    "m250_keffiyeh_color.tga",
+    "m250_keffiyeh_normal.tga"
+   ],
+   "bearded man, long white robe, red headscarf"
+  ],
+  "male_adult_20": [
+   "Avatars/Adults/Male_Adult_20/Export/Male_Adult_20.fbx",
+   [
+    "m027_body_color.tga",
+    "m027_body_normal.tga",
+    "m027_head_color.tga",
+    "m027_head_normal.tga"
+   ],
+   "young man, brown hooded jumper, jeans"
+  ],
+  "male_adult_21": [
+   "Avatars/Adults/Male_Adult_21/Export/Male_Adult_21.fbx",
+   [
+    "m251_body_color.tga",
+    "m251_body_normal.tga",
+    "m251_head_color.tga",
+    "m251_head_normal.tga",
+    "m251_keffiyeh_color.tga",
+    "m251_keffiyeh_normal.tga"
+   ],
+   "man, long white robe, red headscarf"
+  ],
+  "male_child_01": [
+   "Avatars/Children/Male_Child_01/Export/Male_Child_01.fbx",
+   [
+    "cm001_body_color.tga",
+    "cm001_body_normal.tga",
+    "cm001_head_color.tga",
+    "cm001_head_normal.tga"
+   ],
+   "boy, child, blue jumper, jeans"
+  ],
+  "male_child_02": [
+   "Avatars/Children/Male_Child_02/Export/Male_Child_02.fbx",
+   [
+    "cm012_body_color.tga",
+    "cm012_body_normal.tga",
+    "cm012_head_color.tga",
+    "cm012_head_normal.tga"
+   ],
+   "boy, child, orange football shirt, shorts"
+  ],
+  "medical_female_01": [
+   "Avatars/Professions/Medical_Female_01/Export/Medical_Female_01.fbx",
+   [
+    "f152_body_color.tga",
+    "f152_body_normal.tga",
+    "f152_head_color.tga",
+    "f152_head_normal.tga",
+    "f152_opacity_color.tga"
+   ],
+   "nurse, white tunic, white trousers"
+  ],
+  "medical_female_02": [
+   "Avatars/Professions/Medical_Female_02/Export/Medical_Female_02.fbx",
+   [
+    "f153_body_color.tga",
+    "f153_body_normal.tga",
+    "f153_head_color.tga",
+    "f153_head_normal.tga",
+    "f153_opacity_color.tga",
+    "f153_stetoskop_color.tga",
+    "f153_stetoskop_normal.tga"
+   ],
+   "doctor, woman, white coat, stethoscope"
+  ],
+  "medical_female_03": [
+   "Avatars/Professions/Medical_Female_03/Export/Medical_Female_03.fbx",
+   [
+    "f154_body_color_blue.tga",
+    "f154_body_normal.tga",
+    "f154_head_color.tga",
+    "f154_head_normal.tga",
+    "f154_opacity_color.tga"
+   ],
+   "paramedic, woman, blue jacket"
+  ],
+  "medical_male_01": [
+   "Avatars/Professions/Medical_Male_01/Export/Medical_Male_01.fbx",
+   [
+    "m152_body_color.tga",
+    "m152_body_normal.tga",
+    "m152_head_color.tga",
+    "m152_head_normal.tga",
+    "m152_opacity_color.tga"
+   ],
+   "man, white coat, white trousers, scientist, laboratory"
+  ],
+  "medical_male_02": [
+   "Avatars/Professions/Medical_Male_02/Export/Medical_Male_02.fbx",
+   [
+    "m154_body_color_blue.tga",
+    "m154_body_normal.tga",
+    "m154_head_color.tga",
+    "m154_head_normal.tga",
+    "m154_opacity_color.tga"
+   ],
+   "paramedic, blue jacket"
+  ],
+  "medical_male_03": [
+   "Avatars/Professions/Medical_Male_03/Export/Medical_Male_03.fbx",
+   [
+    "m153_body_color.tga",
+    "m153_body_normal.tga",
+    "m153_head_color.tga",
+    "m153_head_normal.tga",
+    "m153_stetoskop_color.tga",
+    "m153_stetoskop_normal.tga"
+   ],
+   "doctor, white coat, shirt and tie, moustache, stethoscope"
+  ],
+  "medical_male_04": [
+   "Avatars/Professions/Medical_Male_04/Export/Medical_Male_04.fbx",
+   [
+    "m162_body_color.tga",
+    "m162_body_normal.tga",
+    "m162_head_color.tga",
+    "m162_head_normal.tga",
+    "m162_protection_color.tga",
+    "m162_protection_normal.tga"
+   ],
+   "surgeon, green clothes, cap and mask"
+  ],
+  "medical_male_05": [
+   "Avatars/Professions/Medical_Male_05/Export/Medical_Male_05.fbx",
+   [
+    "m163_body_color.tga",
+    "m163_body_normal.tga",
+    "m163_head_color.tga",
+    "m163_head_normal.tga",
+    "m163_protection_color.tga",
+    "m163_protection_normal.tga"
+   ],
+   "surgeon, blue apron, cap and mask"
+  ],
+  "military_female_01": [
+   "Avatars/Professions/Military_Female_01/Export/Military_Female_01.fbx",
+   [
+    "sf003_body_color_acu.tga",
+    "sf003_body_normal.tga",
+    "sf003_equipment_color_acu.tga",
+    "sf003_equipment_normal.tga",
+    "sf003_head_color.tga",
+    "sf003_head_normal.tga",
+    "sf003_helmet_color_acu.tga",
+    "sf003_helmet_normal.tga"
+   ],
+   "soldier, woman, grey camouflage, helmet, vest"
+  ],
+  "military_female_02": [
+   "Avatars/Professions/Military_Female_02/Export/Military_Female_02.fbx",
+   [
+    "sf004_body_color_acu.tga",
+    "sf004_body_normal.tga",
+    "sf004_equipment_color_acu.tga",
+    "sf004_equipment_normal.tga",
+    "sf004_head_color.tga",
+    "sf004_head_normal.tga",
+    "sf004_helmet_color_acu.tga",
+    "sf004_helmet_normal.tga"
+   ],
+   "soldier, woman, grey camouflage, helmet, vest"
+  ],
+  "military_male_01": [
+   "Avatars/Professions/Military_Male_01/Export/Military_Male_01.fbx",
+   [
+    "sm002_body_color_acu.tga",
+    "sm002_body_normal.tga",
+    "sm002_combat_knife_color.tga",
+    "sm002_combat_knife_normal.tga",
+    "sm002_equipment_color_acu.tga",
+    "sm002_equipment_normal.tga",
+    "sm002_head_color.tga",
+    "sm002_head_normal.tga",
+    "sm002_helmet_color_acu.tga",
+    "sm002_helmet_normal.tga"
+   ],
+   "soldier, grey camouflage, helmet, vest"
+  ],
+  "military_male_02": [
+   "Avatars/Professions/Military_Male_02/Export/Military_Male_02.fbx",
+   [
+    "sm024_body_color_acu.tga",
+    "sm024_body_normal.tga",
+    "sm024_head_color_acu.tga",
+    "sm024_head_normal.tga"
+   ],
+   "soldier, officer, grey camouflage, cap"
+  ],
+  "military_male_03": [
+   "Avatars/Professions/Military_Male_03/Export/Military_Male_03.fbx",
+   [
+    "sm004_body_color_acu.tga",
+    "sm004_body_normal.tga",
+    "sm004_equipment_color_acu.tga",
+    "sm004_equipment_normal.tga",
+    "sm004_head_color.tga",
+    "sm004_head_normal.tga",
+    "sm004_helmet_color_acu.tga",
+    "sm004_helmet_normal.tga",
+    "sm004_pistol_color.tga",
+    "sm004_pistol_normal.tga"
+   ],
+   "soldier, grey camouflage, helmet, sunglasses, vest"
+  ],
+  "military_male_04": [
+   "Avatars/Professions/Military_Male_04/Export/Military_Male_04.fbx",
+   [
+    "sm005_body_color_acu.tga",
+    "sm005_body_normal.tga",
+    "sm005_equipment_color_acu.tga",
+    "sm005_equipment_normal.tga",
+    "sm005_head_color.tga",
+    "sm005_head_normal.tga",
+    "sm005_helmet_color_acu.tga",
+    "sm005_helmet_normal.tga"
+   ],
+   "soldier, grey camouflage, helmet with a night-vision mount, vest"
+  ],
+  "military_male_05": [
+   "Avatars/Professions/Military_Male_05/Export/Military_Male_05.fbx",
+   [
+    "sm022_body_color_acu.tga",
+    "sm022_body_normal.tga",
+    "sm022_head_color_acu.tga",
+    "sm022_head_normal.tga"
+   ],
+   "soldier, grey camouflage, cap"
+  ],
+  "military_male_06": [
+   "Avatars/Professions/Military_Male_06/Export/Military_Male_06.fbx",
+   [
+    "sm021_body_color_acu.tga",
+    "sm021_body_normal.tga",
+    "sm021_head_color_acu.tga",
+    "sm021_head_normal.tga"
+   ],
+   "soldier, grey camouflage, cap"
+  ],
+  "pilot_female_01": [
+   "Avatars/Professions/Pilot_Female_01/Export/Pilot_Female_01.fbx",
+   [
+    "f168_body_color.tga",
+    "f168_body_normal.tga",
+    "f168_hat_color.tga",
+    "f168_hat_normal.tga",
+    "f168_head_color.tga",
+    "f168_head_normal.tga"
+   ],
+   "ship's officer, woman, white shirt, white peaked cap"
+  ],
+  "pilot_female_02": [
+   "Avatars/Professions/Pilot_Female_02/Export/Pilot_Female_02.fbx",
+   [
+    "f169_body_color.tga",
+    "f169_body_normal.tga",
+    "f169_hat_color.tga",
+    "f169_hat_normal.tga",
+    "f169_head_color.tga",
+    "f169_head_normal.tga"
+   ],
+   "ship's officer, woman, white shirt, white peaked cap"
+  ],
+  "pilot_male_01": [
+   "Avatars/Professions/Pilot_Male_01/Export/Pilot_Male_01.fbx",
+   [
+    "m150_body_color.tga",
+    "m150_body_normal.tga",
+    "m150_head_color.tga",
+    "m150_head_normal.tga"
+   ],
+   "airline pilot, black uniform, peaked cap, good for a train guard or an officer too"
+  ],
+  "pilot_male_02": [
+   "Avatars/Professions/Pilot_Male_02/Export/Pilot_Male_02.fbx",
+   [
+    "m151_body_color.tga",
+    "m151_body_normal.tga",
+    "m151_head_color.tga",
+    "m151_head_normal.tga"
+   ],
+   "older airline pilot, captain, black uniform, peaked cap, moustache"
+  ],
+  "pilot_male_03": [
+   "Avatars/Professions/Pilot_Male_03/Export/Pilot_Male_03.fbx",
+   [
+    "m167_body_color.tga",
+    "m167_body_normal.tga",
+    "m167_head_color.tga",
+    "m167_head_normal.tga"
+   ],
+   "ship's captain, white shirt, white peaked cap"
+  ],
+  "police_female_01": [
+   "Avatars/Professions/Police_Female_01/Export/Police_Female_01.fbx",
+   [
+    "m157_body_color.tga",
+    "m157_body_normal.tga",
+    "m157_equipment_color.tga",
+    "m157_equipment_normal.tga",
+    "m157_head_color.tga",
+    "m157_head_normal.tga",
+    "m157_helmet_color.tga",
+    "m157_helmet_normal.tga",
+    "m157_machinegun_color.tga",
+    "m157_machinegun_normal.tga",
+    "m157_opacity_color.tga",
+    "m157_opacity_normal.tga",
+    "m157_pistol_color.tga",
+    "m157_pistol_normal.tga",
+    "m157_shotgun_color.tga",
+    "m157_shotgun_normal.tga"
+   ],
+   "riot police, woman, black armour, helmet with visor"
+  ],
+  "police_male_01": [
+   "Avatars/Professions/Police_Male_01/Export/Police_Male_01.fbx",
+   [
+    "m220_body_color.tga",
+    "m220_body_normal.tga",
+    "m220_equipment_color.tga",
+    "m220_equipment_normal.tga",
+    "m220_head_color.tga",
+    "m220_head_normal.tga",
+    "m220_pistol_color.tga",
+    "m220_pistol_normal.tga"
+   ],
+   "policeman, pale blue uniform, cap, moustache"
+  ],
+  "police_male_02": [
+   "Avatars/Professions/Police_Male_02/Export/Police_Male_02.fbx",
+   [
+    "m158_body_color.tga",
+    "m158_body_normal.tga",
+    "m158_equipment_color.tga",
+    "m158_equipment_normal.tga",
+    "m158_head_color.tga",
+    "m158_head_normal.tga",
+    "m158_helmet_color.tga",
+    "m158_helmet_normal.tga",
+    "m158_opacity_color.tga",
+    "m158_opacity_normal.tga",
+    "m158_pistol_color.tga",
+    "m158_pistol_normal.tga"
+   ],
+   "special police, black armour, helmet, covered face"
+  ],
+  "police_male_03": [
+   "Avatars/Professions/Police_Male_03/Export/Police_Male_03.fbx",
+   [
+    "m156_body_color.tga",
+    "m156_body_normal.tga",
+    "m156_equipment_color.tga",
+    "m156_equipment_normal.tga",
+    "m156_head_color.tga",
+    "m156_head_normal.tga",
+    "m156_pistol_color.tga",
+    "m156_pistol_normal.tga",
+    "m172_body_color.tga",
+    "m172_body_normal.tga",
+    "m172_equipment_color.tga",
+    "m172_equipment_normal.tga",
+    "m172_head_color.tga",
+    "m172_head_normal.tga",
+    "m172_pistol_color.tga",
+    "m172_pistol_normal.tga"
+   ],
+   "policeman, dark uniform, tie, peaked cap, good for the past too"
+  ],
+  "police_male_04": [
+   "Avatars/Professions/Police_Male_04/Export/Police_Male_04.fbx",
+   [
+    "m173_body_color.tga",
+    "m173_body_normal.tga",
+    "m173_equipment_color.tga",
+    "m173_equipment_normal.tga",
+    "m173_head_color.tga",
+    "m173_head_normal.tga",
+    "m173_pistol_color.tga",
+    "m173_pistol_normal.tga"
+   ],
+   "military policeman, black shirt, red beret"
+  ],
+  "police_male_05": [
+   "Avatars/Professions/Police_Male_05/Export/Police_Male_05.fbx",
+   [
+    "m169_body_color.tga",
+    "m169_body_normal.tga",
+    "m169_head_color.tga",
+    "m169_head_normal.tga"
+   ],
+   "port officer, sailor, white shirt, white peaked cap"
+  ],
+  "police_male_06": [
+   "Avatars/Professions/Police_Male_06/Export/Police_Male_06.fbx",
+   [
+    "m175_body_color.tga",
+    "m175_body_normal.tga",
+    "m175_head_color.tga",
+    "m175_head_normal.tga"
+   ],
+   "detective, police vest, T-shirt, jeans"
+  ],
+  "police_male_07": [
+   "Avatars/Professions/Police_Male_07/Export/Police_Male_07.fbx",
+   [
+    "m176_body_color.tga",
+    "m176_body_normal.tga",
+    "m176_head_color.tga",
+    "m176_head_normal.tga"
+   ],
+   "detective, police vest, white shirt, tie, beard"
+  ],
+  "security_female_01": [
+   "Avatars/Professions/Security_Female_01/Export/Security_Female_01.fbx",
+   [
+    "f170_body_color.tga",
+    "f170_body_normal.tga",
+    "f170_hat_color.tga",
+    "f170_hat_normal.tga",
+    "f170_head_color.tga",
+    "f170_head_normal.tga",
+    "f170_pistol_color.tga",
+    "f170_pistol_normal.tga"
+   ],
+   "security guard, woman, black jacket, cap"
+  ],
+  "security_male_01": [
+   "Avatars/Professions/Security_Male_01/Export/Security_Male_01.fbx",
+   [
+    "m171_body_color.tga",
+    "m171_body_normal.tga",
+    "m171_equipment_color.tga",
+    "m171_equipment_normal.tga",
+    "m171_head_color.tga",
+    "m171_head_normal.tga"
+   ],
+   "older guard, grey uniform shirt, black tie, peaked cap, prison guard, night watchman"
+  ],
+  "sports_female_02": [
+   "Avatars/Professions/Sports_Female_02/Export/Sports_Female_02.fbx",
+   [
+    "f013_body_color.tga",
+    "f013_body_normal.tga",
+    "f013_head_color.tga",
+    "f013_head_normal.tga",
+    "f013_opacity_color.tga"
+   ],
+   "woman, grey vest top, dark trousers, trainers"
+  ],
+  "sports_male_02": [
+   "Avatars/Professions/Sports_Male_02/Export/Sports_Male_02.fbx",
+   [
+    "m301_body_color.tga",
+    "m301_body_normal.tga",
+    "m301_head_color.tga",
+    "m301_head_normal.tga"
+   ],
+   "footballer, black and white shirt"
+  ],
+  "sports_male_03": [
+   "Avatars/Professions/Sports_Male_03/Export/Sports_Male_03.fbx",
+   [
+    "m300_body_color.tga",
+    "m300_body_normal.tga",
+    "m300_head_color.tga",
+    "m300_head_normal.tga",
+    "m300_opacity_color.tga"
+   ],
+   "footballer, black and white shirt, long curly hair"
+  ],
+  "sports_male_04": [
+   "Avatars/Professions/Sports_Male_04/Export/Sports_Male_04.fbx",
+   [
+    "m026_body_color.tga",
+    "m026_body_normal.tga",
+    "m026_head_color.tga",
+    "m026_head_normal.tga"
+   ],
+   "runner, blue vest, white shorts"
+  ],
+  "wood_male_01": [
+   "Avatars/Professions/Wood_Male_01/Export/Wood_Male_01.fbx",
+   [
+    "m110_body_color.tga",
+    "m110_body_normal.tga",
+    "m110_head_color.tga",
+    "m110_head_normal.tga"
+   ],
+   "man, denim shirt, jeans, cap, truck driver, farmhand"
+  ]
+ },
+ "movements": {
+  "f_cell_phone_textmessage": "Animations/all_animations_max_motextr_static/f_cell_phone_textmessage.max.fbx",
+  "f_cheer_01": "Animations/all_animations_max_motextr_static/f_cheer_01.max.fbx",
+  "f_cheer_02": "Animations/all_animations_max_motextr_static/f_cheer_02.max.fbx",
+  "f_cheer_03": "Animations/all_animations_max_motextr_static/f_cheer_03.max.fbx",
+  "f_cheer_04": "Animations/all_animations_max_motextr_static/f_cheer_04.max.fbx",
+  "f_cheer_05": "Animations/all_animations_max_motextr_static/f_cheer_05.max.fbx",
+  "f_claphands_01": "Animations/all_animations_max_motextr_static/f_claphands_01.max.fbx",
+  "f_claphands_02": "Animations/all_animations_max_motextr_static/f_claphands_02.max.fbx",
+  "f_crouch_gestic": "Animations/all_animations_max_motextr_static/f_crouch_gestic.max.fbx",
+  "f_crouch_idle": "Animations/all_animations_max_motextr_static/f_crouch_idle.max.fbx",
+  "f_crouch_in": "Animations/all_animations_max_motextr_static/f_crouch_in.max.fbx",
+  "f_crouch_out": "Animations/all_animations_max_motextr_static/f_crouch_out.max.fbx",
+  "f_dancing_affective": "Animations/all_animations_max_motextr_static/f_dancing_affective.max.fbx",
+  "f_dancing_aggressive": "Animations/all_animations_max_motextr_static/f_dancing_aggressive.max.fbx",
+  "f_dancing_cool": "Animations/all_animations_max_motextr_static/f_dancing_cool.max.fbx",
+  "f_dancing_neutral": "Animations/all_animations_max_motextr_static/f_dancing_neutral.max.fbx",
+  "f_dancing_silly": "Animations/all_animations_max_motextr_static/f_dancing_silly.max.fbx",
+  "f_documentfile_idle": "Animations/all_animations_max_motextr_static/f_documentfile_idle.max.fbx",
+  "f_documents_check": "Animations/all_animations_max_motextr_static/f_documents_check.max.fbx",
+  "f_documents_idle": "Animations/all_animations_max_motextr_static/f_documents_idle.max.fbx",
+  "f_documents_in": "Animations/all_animations_max_motextr_static/f_documents_in.max.fbx",
+  "f_documents_note": "Animations/all_animations_max_motextr_static/f_documents_note.max.fbx",
+  "f_documents_out": "Animations/all_animations_max_motextr_static/f_documents_out.max.fbx",
+  "f_documents_take": "Animations/all_animations_max_motextr_static/f_documents_take.max.fbx",
+  "f_drink_drinking": "Animations/all_animations_max_motextr_static/f_drink_drinking.max.fbx",
+  "f_drink_idle": "Animations/all_animations_max_motextr_static/f_drink_idle.max.fbx",
+  "f_gestic_laugh_extreme": "Animations/all_animations_max_motextr_static/f_gestic_laugh_extreme.max.fbx",
+  "f_gestic_laugh_loud": "Animations/all_animations_max_motextr_static/f_gestic_laugh_loud.max.fbx",
+  "f_gestic_laugh_low": "Animations/all_animations_max_motextr_static/f_gestic_laugh_low.max.fbx",
+  "f_gestic_listen_accept_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_accept_01.max.fbx",
+  "f_gestic_listen_accept_02": "Animations/all_animations_max_motextr_static/f_gestic_listen_accept_02.max.fbx",
+  "f_gestic_listen_accept_03": "Animations/all_animations_max_motextr_static/f_gestic_listen_accept_03.max.fbx",
+  "f_gestic_listen_accept_04": "Animations/all_animations_max_motextr_static/f_gestic_listen_accept_04.max.fbx",
+  "f_gestic_listen_accept_05": "Animations/all_animations_max_motextr_static/f_gestic_listen_accept_05.max.fbx",
+  "f_gestic_listen_angry_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_angry_01.max.fbx",
+  "f_gestic_listen_deny_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_deny_01.max.fbx",
+  "f_gestic_listen_deny_02": "Animations/all_animations_max_motextr_static/f_gestic_listen_deny_02.max.fbx",
+  "f_gestic_listen_deny_03": "Animations/all_animations_max_motextr_static/f_gestic_listen_deny_03.max.fbx",
+  "f_gestic_listen_deny_04": "Animations/all_animations_max_motextr_static/f_gestic_listen_deny_04.max.fbx",
+  "f_gestic_listen_deny_05": "Animations/all_animations_max_motextr_static/f_gestic_listen_deny_05.max.fbx",
+  "f_gestic_listen_excited_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_excited_01.max.fbx",
+  "f_gestic_listen_left_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_left_01.max.fbx",
+  "f_gestic_listen_nervous_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_nervous_01.max.fbx",
+  "f_gestic_listen_neutral_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_neutral_01.max.fbx",
+  "f_gestic_listen_neutral_02": "Animations/all_animations_max_motextr_static/f_gestic_listen_neutral_02.max.fbx",
+  "f_gestic_listen_neutral_03": "Animations/all_animations_max_motextr_static/f_gestic_listen_neutral_03.max.fbx",
+  "f_gestic_listen_relaxed_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_relaxed_01.max.fbx",
+  "f_gestic_listen_right_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_right_01.max.fbx",
+  "f_gestic_listen_sad_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_sad_01.max.fbx",
+  "f_gestic_listen_self-assured_01": "Animations/all_animations_max_motextr_static/f_gestic_listen_self-assured_01.max.fbx",
+  "f_gestic_presentation_left_01": "Animations/all_animations_max_motextr_static/f_gestic_presentation_left_01.max.fbx",
+  "f_gestic_presentation_right_01": "Animations/all_animations_max_motextr_static/f_gestic_presentation_right_01.max.fbx",
+  "f_gestic_shrug_01": "Animations/all_animations_max_motextr_static/f_gestic_shrug_01.max.fbx",
+  "f_gestic_shrug_02": "Animations/all_animations_max_motextr_static/f_gestic_shrug_02.max.fbx",
+  "f_gestic_talk_angry_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_angry_01.max.fbx",
+  "f_gestic_talk_cool": "Animations/all_animations_max_motextr_static/f_gestic_talk_cool.max.fbx",
+  "f_gestic_talk_excited_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_excited_01.max.fbx",
+  "f_gestic_talk_excited_02": "Animations/all_animations_max_motextr_static/f_gestic_talk_excited_02.max.fbx",
+  "f_gestic_talk_femalestressed_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_femalestressed_01.max.fbx",
+  "f_gestic_talk_left_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_left_01.max.fbx",
+  "f_gestic_talk_nervous_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_nervous_01.max.fbx",
+  "f_gestic_talk_nervous_02": "Animations/all_animations_max_motextr_static/f_gestic_talk_nervous_02.max.fbx",
+  "f_gestic_talk_neutral_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_neutral_01.max.fbx",
+  "f_gestic_talk_neutral_02": "Animations/all_animations_max_motextr_static/f_gestic_talk_neutral_02.max.fbx",
+  "f_gestic_talk_neutral_03": "Animations/all_animations_max_motextr_static/f_gestic_talk_neutral_03.max.fbx",
+  "f_gestic_talk_relaxed_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_relaxed_01.max.fbx",
+  "f_gestic_talk_relaxed_02": "Animations/all_animations_max_motextr_static/f_gestic_talk_relaxed_02.max.fbx",
+  "f_gestic_talk_right_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_right_01.max.fbx",
+  "f_gestic_talk_sad_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_sad_01.max.fbx",
+  "f_gestic_talk_self-assured_01": "Animations/all_animations_max_motextr_static/f_gestic_talk_self-assured_01.max.fbx",
+  "f_gestic_talk_self-assured_02": "Animations/all_animations_max_motextr_static/f_gestic_talk_self-assured_02.max.fbx",
+  "f_gestic_thoughtful_01": "Animations/all_animations_max_motextr_static/f_gestic_thoughtful_01.max.fbx",
+  "f_headphones_idle": "Animations/all_animations_max_motextr_static/f_headphones_idle.max.fbx",
+  "f_hold_bag_idle_01": "Animations/all_animations_max_motextr_static/f_hold_bag_idle_01.max.fbx",
+  "f_hold_bag_listen": "Animations/all_animations_max_motextr_static/f_hold_bag_listen.max.fbx",
+  "f_hold_bag_talk": "Animations/all_animations_max_motextr_static/f_hold_bag_talk.max.fbx",
+  "f_idle_angry_01": "Animations/all_animations_max_motextr_static/f_idle_angry_01.max.fbx",
+  "f_idle_breathe_01": "Animations/all_animations_max_motextr_static/f_idle_breathe_01.max.fbx",
+  "f_idle_breathe_02": "Animations/all_animations_max_motextr_static/f_idle_breathe_02.max.fbx",
+  "f_idle_breathe_03": "Animations/all_animations_max_motextr_static/f_idle_breathe_03.max.fbx",
+  "f_idle_cough_01": "Animations/all_animations_max_motextr_static/f_idle_cough_01.max.fbx",
+  "f_idle_cough_02": "Animations/all_animations_max_motextr_static/f_idle_cough_02.max.fbx",
+  "f_idle_drunk_01": "Animations/all_animations_max_motextr_static/f_idle_drunk_01.max.fbx",
+  "f_idle_dust_01": "Animations/all_animations_max_motextr_static/f_idle_dust_01.max.fbx",
+  "f_idle_finger_nail_01": "Animations/all_animations_max_motextr_static/f_idle_finger nail_01.max.fbx",
+  "f_idle_look_around_01": "Animations/all_animations_max_motextr_static/f_idle_look_around_01.max.fbx",
+  "f_idle_look_around_02": "Animations/all_animations_max_motextr_static/f_idle_look_around_02.max.fbx",
+  "f_idle_look_around_03": "Animations/all_animations_max_motextr_static/f_idle_look_around_03.max.fbx",
+  "f_idle_move_01": "Animations/all_animations_max_motextr_static/f_idle_move_01.max.fbx",
+  "f_idle_move_leg_01": "Animations/all_animations_max_motextr_static/f_idle_move_leg_01.max.fbx",
+  "f_idle_nervous_01": "Animations/all_animations_max_motextr_static/f_idle_nervous_01.max.fbx",
+  "f_idle_nervous_02": "Animations/all_animations_max_motextr_static/f_idle_nervous_02.max.fbx",
+  "f_idle_nervous_03": "Animations/all_animations_max_motextr_static/f_idle_nervous_03.max.fbx",
+  "f_idle_neutral_01": "Animations/all_animations_max_motextr_static/f_idle_neutral_01.max.fbx",
+  "f_idle_neutral_02": "Animations/all_animations_max_motextr_static/f_idle_neutral_02.max.fbx",
+  "f_idle_neutral_03": "Animations/all_animations_max_motextr_static/f_idle_neutral_03.max.fbx",
+  "f_idle_neutral_04": "Animations/all_animations_max_motextr_static/f_idle_neutral_04.max.fbx",
+  "f_idle_neutral_05": "Animations/all_animations_max_motextr_static/f_idle_neutral_05.max.fbx",
+  "f_idle_neutral_06": "Animations/all_animations_max_motextr_static/f_idle_neutral_06.max.fbx",
+  "f_idle_neutral_07": "Animations/all_animations_max_motextr_static/f_idle_neutral_07.max.fbx",
+  "f_idle_neutral_08": "Animations/all_animations_max_motextr_static/f_idle_neutral_08.max.fbx",
+  "f_idle_neutral_09": "Animations/all_animations_max_motextr_static/f_idle_neutral_09.max.fbx",
+  "f_idle_roll_head_01": "Animations/all_animations_max_motextr_static/f_idle_roll_head_01.max.fbx",
+  "f_idle_roll_head_02": "Animations/all_animations_max_motextr_static/f_idle_roll_head_02.max.fbx",
+  "f_idle_scratch_head_01": "Animations/all_animations_max_motextr_static/f_idle_scratch_head_01.max.fbx",
+  "f_idle_shake_arms_01": "Animations/all_animations_max_motextr_static/f_idle_shake_arms_01.max.fbx",
+  "f_idle_shake_leg_01": "Animations/all_animations_max_motextr_static/f_idle_shake_leg_01.max.fbx",
+  "f_idle_stretch_arms_01": "Animations/all_animations_max_motextr_static/f_idle_stretch_arms_01.max.fbx",
+  "f_idle_touch_face_01": "Animations/all_animations_max_motextr_static/f_idle_touch_face_01.max.fbx",
+  "f_idle_touch_hair_01": "Animations/all_animations_max_motextr_static/f_idle_touch_hair_01.max.fbx",
+  "f_idle_waiting_01": "Animations/all_animations_max_motextr_static/f_idle_waiting_01.max.fbx",
+  "f_idle_yawn_01": "Animations/all_animations_max_motextr_static/f_idle_yawn_01.max.fbx",
+  "f_invite_sit": "Animations/all_animations_max_motextr_static/f_invite_sit.max.fbx",
+  "f_knock_door": "Animations/all_animations_max_motextr_static/f_knock_door.max.fbx",
+  "f_listen_door": "Animations/all_animations_max_motextr_static/f_listen_door.max.fbx",
+  "f_moderate_01": "Animations/all_animations_max_motextr_static/f_moderate_01.max.fbx",
+  "f_moderate_02": "Animations/all_animations_max_motextr_static/f_moderate_02.max.fbx",
+  "f_newspaper_arm_idle": "Animations/all_animations_max_motextr_static/f_newspaper_arm_idle.max.fbx",
+  "f_newspaper_hand_idle": "Animations/all_animations_max_motextr_static/f_newspaper_hand_idle.max.fbx",
+  "f_sit_chair_breathe_01": "Animations/all_animations_max_motextr_static/f_sit_chair_breathe_01.max.fbx",
+  "f_sit_chair_gestic_shrug_01": "Animations/all_animations_max_motextr_static/f_sit_chair_gestic_shrug_01.max.fbx",
+  "f_sit_chair_gestic_shrug_02": "Animations/all_animations_max_motextr_static/f_sit_chair_gestic_shrug_02.max.fbx",
+  "f_sit_chair_gestic_thoughtful": "Animations/all_animations_max_motextr_static/f_sit_chair_gestic_thoughtful.max.fbx",
+  "f_sit_chair_idle_cough": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_cough.max.fbx",
+  "f_sit_chair_idle_dust": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_dust.max.fbx",
+  "f_sit_chair_idle_finger_nail": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_finger nail.max.fbx",
+  "f_sit_chair_idle_look_around": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_look_around.max.fbx",
+  "f_sit_chair_idle_neutral_01": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_neutral_01.max.fbx",
+  "f_sit_chair_idle_neutral_02": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_neutral_02.max.fbx",
+  "f_sit_chair_idle_relaxed_01": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_relaxed_01.max.fbx",
+  "f_sit_chair_idle_roll_head": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_roll_head.max.fbx",
+  "f_sit_chair_idle_scratch_head": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_scratch_head.max.fbx",
+  "f_sit_chair_idle_touch_face": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_touch_face.max.fbx",
+  "f_sit_chair_idle_touch_hair": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_touch_hair.max.fbx",
+  "f_sit_chair_idle_waiting_01": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_waiting_01.max.fbx",
+  "f_sit_chair_idle_waiting_02": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_waiting_02.max.fbx",
+  "f_sit_chair_idle_yawn": "Animations/all_animations_max_motextr_static/f_sit_chair_idle_yawn.max.fbx",
+  "f_sit_table_breathe_01": "Animations/all_animations_max_motextr_static/f_sit_table_breathe_01.max.fbx",
+  "f_sit_table_gestic_shrug_01": "Animations/all_animations_max_motextr_static/f_sit_table_gestic_shrug_01.max.fbx",
+  "f_sit_table_gestic_shrug_02": "Animations/all_animations_max_motextr_static/f_sit_table_gestic_shrug_02.max.fbx",
+  "f_sit_table_gestic_thoughtful": "Animations/all_animations_max_motextr_static/f_sit_table_gestic_thoughtful.max.fbx",
+  "f_sit_table_idle_cough": "Animations/all_animations_max_motextr_static/f_sit_table_idle_cough.max.fbx",
+  "f_sit_table_idle_dust": "Animations/all_animations_max_motextr_static/f_sit_table_idle_dust.max.fbx",
+  "f_sit_table_idle_look_around": "Animations/all_animations_max_motextr_static/f_sit_table_idle_look_around.max.fbx",
+  "f_sit_table_idle_neutral_01": "Animations/all_animations_max_motextr_static/f_sit_table_idle_neutral_01.max.fbx",
+  "f_sit_table_idle_neutral_02": "Animations/all_animations_max_motextr_static/f_sit_table_idle_neutral_02.max.fbx",
+  "f_sit_table_idle_relaxed_01": "Animations/all_animations_max_motextr_static/f_sit_table_idle_relaxed_01.max.fbx",
+  "f_sit_table_idle_roll_head": "Animations/all_animations_max_motextr_static/f_sit_table_idle_roll_head.max.fbx",
+  "f_sit_table_idle_scratch_head": "Animations/all_animations_max_motextr_static/f_sit_table_idle_scratch_head.max.fbx",
+  "f_sit_table_idle_stretch_arms": "Animations/all_animations_max_motextr_static/f_sit_table_idle_stretch arms.max.fbx",
+  "f_sit_table_idle_touch_face": "Animations/all_animations_max_motextr_static/f_sit_table_idle_touch_face.max.fbx",
+  "f_sit_table_idle_touch_hair": "Animations/all_animations_max_motextr_static/f_sit_table_idle_touch_hair.max.fbx",
+  "f_sit_table_idle_waiting_01": "Animations/all_animations_max_motextr_static/f_sit_table_idle_waiting_01.max.fbx",
+  "f_sit_table_idle_yawn": "Animations/all_animations_max_motextr_static/f_sit_table_idle_yawn.max.fbx",
+  "f_take_picture": "Animations/all_animations_max_motextr_static/f_take_picture.max.fbx",
+  "f_trolley_idle": "Animations/all_animations_max_motextr_static/f_trolley_idle.max.fbx",
+  "f_trolley_listen": "Animations/all_animations_max_motextr_static/f_trolley_listen.max.fbx",
+  "f_trolley_talk": "Animations/all_animations_max_motextr_static/f_trolley_talk.max.fbx",
+  "f_try_door_inwards": "Animations/all_animations_max_motextr_static/f_try_door_inwards.max.fbx",
+  "f_try_door_outwards": "Animations/all_animations_max_motextr_static/f_try_door_outwards.max.fbx",
+  "f_umbrella_idle_01": "Animations/all_animations_max_motextr_static/f_umbrella_idle_01.max.fbx",
+  "f_umbrella_idle_02": "Animations/all_animations_max_motextr_static/f_umbrella_idle_02.max.fbx",
+  "f_umbrella_listen_01": "Animations/all_animations_max_motextr_static/f_umbrella_listen_01.max.fbx",
+  "f_umbrella_talk_01": "Animations/all_animations_max_motextr_static/f_umbrella_talk_01.max.fbx",
+  "f_wave_01": "Animations/all_animations_max_motextr_static/f_wave_01.max.fbx",
+  "f_wave_02": "Animations/all_animations_max_motextr_static/f_wave_02.max.fbx",
+  "f_work_mid": "Animations/all_animations_max_motextr_static/f_work_mid.max.fbx",
+  "f_work_table": "Animations/all_animations_max_motextr_static/f_work_table.max.fbx",
+  "m_cell_phone_listen_01": "Animations/all_animations_max_motextr_static/m_cell_phone_listen_01.max.fbx",
+  "m_cell_phone_talk_01": "Animations/all_animations_max_motextr_static/m_cell_phone_talk_01.max.fbx",
+  "m_cell_phone_textmessage": "Animations/all_animations_max_motextr_static/m_cell_phone_textmessage.max.fbx",
+  "m_cheer_01": "Animations/all_animations_max_motextr_static/m_cheer_01.max.fbx",
+  "m_cheer_03": "Animations/all_animations_max_motextr_static/m_cheer_03.max.fbx",
+  "m_cheer_04": "Animations/all_animations_max_motextr_static/m_cheer_04.max.fbx",
+  "m_cheer_05": "Animations/all_animations_max_motextr_static/m_cheer_05.max.fbx",
+  "m_claphands_01": "Animations/all_animations_max_motextr_static/m_claphands_01.max.fbx",
+  "m_claphands_02": "Animations/all_animations_max_motextr_static/m_claphands_02.max.fbx",
+  "m_crouch_gestic": "Animations/all_animations_max_motextr_static/m_crouch_gestic.max.fbx",
+  "m_crouch_idle": "Animations/all_animations_max_motextr_static/m_crouch_idle.max.fbx",
+  "m_dancing_aggressive": "Animations/all_animations_max_motextr_static/m_dancing_aggressive.max.fbx",
+  "m_dancing_cool": "Animations/all_animations_max_motextr_static/m_dancing_cool.max.fbx",
+  "m_dancing_neutral": "Animations/all_animations_max_motextr_static/m_dancing_neutral.max.fbx",
+  "m_dancing_silly": "Animations/all_animations_max_motextr_static/m_dancing_silly.max.fbx",
+  "m_documentfile_idle": "Animations/all_animations_max_motextr_static/m_documentfile_idle.max.fbx",
+  "m_documents_check": "Animations/all_animations_max_motextr_static/m_documents_check.max.fbx",
+  "m_documents_idle": "Animations/all_animations_max_motextr_static/m_documents_idle.max.fbx",
+  "m_documents_in": "Animations/all_animations_max_motextr_static/m_documents_in.max.fbx",
+  "m_documents_note": "Animations/all_animations_max_motextr_static/m_documents_note.max.fbx",
+  "m_documents_out": "Animations/all_animations_max_motextr_static/m_documents_out.max.fbx",
+  "m_documents_take": "Animations/all_animations_max_motextr_static/m_documents_take.max.fbx",
+  "m_drink_drinking": "Animations/all_animations_max_motextr_static/m_drink_drinking.max.fbx",
+  "m_drink_idle": "Animations/all_animations_max_motextr_static/m_drink_idle.max.fbx",
+  "m_drunk_gestic_01": "Animations/all_animations_max_motextr_static/m_drunk_gestic_01.max.fbx",
+  "m_drunk_gestic_02": "Animations/all_animations_max_motextr_static/m_drunk_gestic_02.max.fbx",
+  "m_gestic_laugh_extreme": "Animations/all_animations_max_motextr_static/m_gestic_laugh_extreme.max.fbx",
+  "m_gestic_laugh_loud": "Animations/all_animations_max_motextr_static/m_gestic_laugh_loud.max.fbx",
+  "m_gestic_laugh_low": "Animations/all_animations_max_motextr_static/m_gestic_laugh_low.max.fbx",
+  "m_gestic_listen_accept_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_accept_01.max.fbx",
+  "m_gestic_listen_accept_02": "Animations/all_animations_max_motextr_static/m_gestic_listen_accept_02.max.fbx",
+  "m_gestic_listen_accept_03": "Animations/all_animations_max_motextr_static/m_gestic_listen_accept_03.max.fbx",
+  "m_gestic_listen_accept_04": "Animations/all_animations_max_motextr_static/m_gestic_listen_accept_04.max.fbx",
+  "m_gestic_listen_accept_05": "Animations/all_animations_max_motextr_static/m_gestic_listen_accept_05.max.fbx",
+  "m_gestic_listen_angry_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_angry_01.max.fbx",
+  "m_gestic_listen_deny_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_deny_01.max.fbx",
+  "m_gestic_listen_deny_02": "Animations/all_animations_max_motextr_static/m_gestic_listen_deny_02.max.fbx",
+  "m_gestic_listen_deny_03": "Animations/all_animations_max_motextr_static/m_gestic_listen_deny_03.max.fbx",
+  "m_gestic_listen_deny_04": "Animations/all_animations_max_motextr_static/m_gestic_listen_deny_04.max.fbx",
+  "m_gestic_listen_deny_05": "Animations/all_animations_max_motextr_static/m_gestic_listen_deny_05.max.fbx",
+  "m_gestic_listen_deny_06": "Animations/all_animations_max_motextr_static/m_gestic_listen_deny_06.max.fbx",
+  "m_gestic_listen_excited_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_excited_01.max.fbx",
+  "m_gestic_listen_left_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_left_01.max.fbx",
+  "m_gestic_listen_nervous_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_nervous_01.max.fbx",
+  "m_gestic_listen_neutral_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_neutral_01.max.fbx",
+  "m_gestic_listen_neutral_02": "Animations/all_animations_max_motextr_static/m_gestic_listen_neutral_02.max.fbx",
+  "m_gestic_listen_neutral_03": "Animations/all_animations_max_motextr_static/m_gestic_listen_neutral_03.max.fbx",
+  "m_gestic_listen_relaxed_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_relaxed_01.max.fbx",
+  "m_gestic_listen_right_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_right_01.max.fbx",
+  "m_gestic_listen_sad_01": "Animations/all_animations_max_motextr_static/m_gestic_listen_sad_01.max.fbx",
+  "m_gestic_presentation_left_01": "Animations/all_animations_max_motextr_static/m_gestic_presentation_left_01.max.fbx",
+  "m_gestic_presentation_right_01": "Animations/all_animations_max_motextr_static/m_gestic_presentation_right_01.max.fbx",
+  "m_gestic_shrug_01": "Animations/all_animations_max_motextr_static/m_gestic_shrug_01.max.fbx",
+  "m_gestic_shrug_02": "Animations/all_animations_max_motextr_static/m_gestic_shrug_02.max.fbx",
+  "m_gestic_talk_cool": "Animations/all_animations_max_motextr_static/m_gestic_talk_cool.max.fbx",
+  "m_gestic_talk_excited_01": "Animations/all_animations_max_motextr_static/m_gestic_talk_excited_01.max.fbx",
+  "m_gestic_talk_left_01": "Animations/all_animations_max_motextr_static/m_gestic_talk_left_01.max.fbx",
+  "m_gestic_talk_nervous_01": "Animations/all_animations_max_motextr_static/m_gestic_talk_nervous_01.max.fbx",
+  "m_gestic_talk_neutral_01": "Animations/all_animations_max_motextr_static/m_gestic_talk_neutral_01.max.fbx",
+  "m_gestic_talk_neutral_02": "Animations/all_animations_max_motextr_static/m_gestic_talk_neutral_02.max.fbx",
+  "m_gestic_talk_neutral_03": "Animations/all_animations_max_motextr_static/m_gestic_talk_neutral_03.max.fbx",
+  "m_gestic_talk_relaxed_01": "Animations/all_animations_max_motextr_static/m_gestic_talk_relaxed_01.max.fbx",
+  "m_gestic_talk_relaxed_02": "Animations/all_animations_max_motextr_static/m_gestic_talk_relaxed_02.max.fbx",
+  "m_gestic_talk_right_01": "Animations/all_animations_max_motextr_static/m_gestic_talk_right_01.max.fbx",
+  "m_gestic_talk_sad_01": "Animations/all_animations_max_motextr_static/m_gestic_talk_sad_01.max.fbx",
+  "m_gestic_thoughtful_01": "Animations/all_animations_max_motextr_static/m_gestic_thoughtful_01.max.fbx",
+  "m_headphones_idle": "Animations/all_animations_max_motextr_static/m_headphones_idle.max.fbx",
+  "m_hold_bag_idle": "Animations/all_animations_max_motextr_static/m_hold_bag_idle.max.fbx",
+  "m_idle_angry_01": "Animations/all_animations_max_motextr_static/m_idle_angry_01.max.fbx",
+  "m_idle_angry_02": "Animations/all_animations_max_motextr_static/m_idle_angry_02.max.fbx",
+  "m_idle_breathe_01": "Animations/all_animations_max_motextr_static/m_idle_breathe_01.max.fbx",
+  "m_idle_breathe_02": "Animations/all_animations_max_motextr_static/m_idle_breathe_02.max.fbx",
+  "m_idle_breathe_03": "Animations/all_animations_max_motextr_static/m_idle_breathe_03.max.fbx",
+  "m_idle_cough_01": "Animations/all_animations_max_motextr_static/m_idle_cough_01.max.fbx",
+  "m_idle_cough_02": "Animations/all_animations_max_motextr_static/m_idle_cough_02.max.fbx",
+  "m_idle_drunk_01": "Animations/all_animations_max_motextr_static/m_idle_drunk_01.max.fbx",
+  "m_idle_drunk_02": "Animations/all_animations_max_motextr_static/m_idle_drunk_02.max.fbx",
+  "m_idle_dust_01": "Animations/all_animations_max_motextr_static/m_idle_dust_01.max.fbx",
+  "m_idle_dust_02": "Animations/all_animations_max_motextr_static/m_idle_dust_02.max.fbx",
+  "m_idle_look_around_01": "Animations/all_animations_max_motextr_static/m_idle_look_around_01.max.fbx",
+  "m_idle_look_around_02": "Animations/all_animations_max_motextr_static/m_idle_look_around_02.max.fbx",
+  "m_idle_look_around_03": "Animations/all_animations_max_motextr_static/m_idle_look_around_03.max.fbx",
+  "m_idle_nervous_01": "Animations/all_animations_max_motextr_static/m_idle_nervous_01.max.fbx",
+  "m_idle_nervous_02": "Animations/all_animations_max_motextr_static/m_idle_nervous_02.max.fbx",
+  "m_idle_nervous_03": "Animations/all_animations_max_motextr_static/m_idle_nervous_03.max.fbx",
+  "m_idle_neutral_01": "Animations/all_animations_max_motextr_static/m_idle_neutral_01.max.fbx",
+  "m_idle_neutral_02": "Animations/all_animations_max_motextr_static/m_idle_neutral_02.max.fbx",
+  "m_idle_neutral_03": "Animations/all_animations_max_motextr_static/m_idle_neutral_03.max.fbx",
+  "m_idle_neutral_04": "Animations/all_animations_max_motextr_static/m_idle_neutral_04.max.fbx",
+  "m_idle_neutral_05": "Animations/all_animations_max_motextr_static/m_idle_neutral_05.max.fbx",
+  "m_idle_neutral_06": "Animations/all_animations_max_motextr_static/m_idle_neutral_06.max.fbx",
+  "m_idle_neutral_07": "Animations/all_animations_max_motextr_static/m_idle_neutral_07.max.fbx",
+  "m_idle_neutral_08": "Animations/all_animations_max_motextr_static/m_idle_neutral_08.max.fbx",
+  "m_idle_neutral_09": "Animations/all_animations_max_motextr_static/m_idle_neutral_09.max.fbx",
+  "m_idle_roll_head_01": "Animations/all_animations_max_motextr_static/m_idle_roll_head_01.max.fbx",
+  "m_idle_scratch_head_01": "Animations/all_animations_max_motextr_static/m_idle_scratch_head_01.max.fbx",
+  "m_idle_scratch_head_02": "Animations/all_animations_max_motextr_static/m_idle_scratch_head_02.max.fbx",
+  "m_idle_shake_arms_01": "Animations/all_animations_max_motextr_static/m_idle_shake_arms_01.max.fbx",
+  "m_idle_shake_leg_01": "Animations/all_animations_max_motextr_static/m_idle_shake_leg_01.max.fbx",
+  "m_idle_stretch_arms_01": "Animations/all_animations_max_motextr_static/m_idle_stretch_arms_01.max.fbx",
+  "m_idle_touch_face_01": "Animations/all_animations_max_motextr_static/m_idle_touch_face_01.max.fbx",
+  "m_idle_touch_face_02": "Animations/all_animations_max_motextr_static/m_idle_touch_face_02.max.fbx",
+  "m_idle_touch_hair_01": "Animations/all_animations_max_motextr_static/m_idle_touch_hair_01.max.fbx",
+  "m_idle_waiting_01": "Animations/all_animations_max_motextr_static/m_idle_waiting_01.max.fbx",
+  "m_idle_waiting_02": "Animations/all_animations_max_motextr_static/m_idle_waiting_02.max.fbx",
+  "m_idle_yawn_01": "Animations/all_animations_max_motextr_static/m_idle_yawn_01.max.fbx",
+  "m_invite_sit": "Animations/all_animations_max_motextr_static/m_invite_sit.max.fbx",
+  "m_knock_door": "Animations/all_animations_max_motextr_static/m_knock_door.max.fbx",
+  "m_listen_door": "Animations/all_animations_max_motextr_static/m_listen_door.max.fbx",
+  "m_moderate_01": "Animations/all_animations_max_motextr_static/m_moderate_01.max.fbx",
+  "m_moderate_02": "Animations/all_animations_max_motextr_static/m_moderate_02.max.fbx",
+  "m_newspaper_arm_idle": "Animations/all_animations_max_motextr_static/m_newspaper_arm_idle.max.fbx",
+  "m_newspaper_hand_idle": "Animations/all_animations_max_motextr_static/m_newspaper_hand_idle.max.fbx",
+  "m_sit_chair_breathe_01": "Animations/all_animations_max_motextr_static/m_sit_chair_breathe_01.max.fbx",
+  "m_sit_chair_gestic_shrug_01": "Animations/all_animations_max_motextr_static/m_sit_chair_gestic_shrug_01.max.fbx",
+  "m_sit_chair_gestic_shrug_02": "Animations/all_animations_max_motextr_static/m_sit_chair_gestic_shrug_02.max.fbx",
+  "m_sit_chair_gestic_thoughtful": "Animations/all_animations_max_motextr_static/m_sit_chair_gestic_thoughtful.max.fbx",
+  "m_sit_chair_idle_cough": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_cough.max.fbx",
+  "m_sit_chair_idle_dust": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_dust.max.fbx",
+  "m_sit_chair_idle_look_around": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_look_around.max.fbx",
+  "m_sit_chair_idle_nervous_01": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_nervous_01.max.fbx",
+  "m_sit_chair_idle_neutral_01": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_neutral_01.max.fbx",
+  "m_sit_chair_idle_neutral_02": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_neutral_02.max.fbx",
+  "m_sit_chair_idle_relaxed_01": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_relaxed_01.max.fbx",
+  "m_sit_chair_idle_roll_head": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_roll_head.max.fbx",
+  "m_sit_chair_idle_scratch_head": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_scratch_head.max.fbx",
+  "m_sit_chair_idle_touch_face": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_touch_face.max.fbx",
+  "m_sit_chair_idle_touch_hair": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_touch_hair.max.fbx",
+  "m_sit_chair_idle_waiting_01": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_waiting_01.max.fbx",
+  "m_sit_chair_idle_waiting_02": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_waiting_02.max.fbx",
+  "m_sit_chair_idle_yawn": "Animations/all_animations_max_motextr_static/m_sit_chair_idle_yawn.max.fbx",
+  "m_sit_table_breathe_01": "Animations/all_animations_max_motextr_static/m_sit_table_breathe_01.max.fbx",
+  "m_sit_table_gestic_shrug_01": "Animations/all_animations_max_motextr_static/m_sit_table_gestic_shrug_01.max.fbx",
+  "m_sit_table_gestic_shrug_02": "Animations/all_animations_max_motextr_static/m_sit_table_gestic_shrug_02.max.fbx",
+  "m_sit_table_gestic_thoughtful": "Animations/all_animations_max_motextr_static/m_sit_table_gestic_thoughtful.max.fbx",
+  "m_sit_table_idle_cough": "Animations/all_animations_max_motextr_static/m_sit_table_idle_cough.max.fbx",
+  "m_sit_table_idle_dust": "Animations/all_animations_max_motextr_static/m_sit_table_idle_dust.max.fbx",
+  "m_sit_table_idle_look_around": "Animations/all_animations_max_motextr_static/m_sit_table_idle_look_around.max.fbx",
+  "m_sit_table_idle_nervous_01": "Animations/all_animations_max_motextr_static/m_sit_table_idle_nervous_01.max.fbx",
+  "m_sit_table_idle_neutral_01": "Animations/all_animations_max_motextr_static/m_sit_table_idle_neutral_01.max.fbx",
+  "m_sit_table_idle_neutral_02": "Animations/all_animations_max_motextr_static/m_sit_table_idle_neutral_02.max.fbx",
+  "m_sit_table_idle_relaxed_01": "Animations/all_animations_max_motextr_static/m_sit_table_idle_relaxed_01.max.fbx",
+  "m_sit_table_idle_roll_head": "Animations/all_animations_max_motextr_static/m_sit_table_idle_roll_head.max.fbx",
+  "m_sit_table_idle_scratch_head": "Animations/all_animations_max_motextr_static/m_sit_table_idle_scratch_head.max.fbx",
+  "m_sit_table_idle_touch_face": "Animations/all_animations_max_motextr_static/m_sit_table_idle_touch_face.max.fbx",
+  "m_sit_table_idle_touch_hair": "Animations/all_animations_max_motextr_static/m_sit_table_idle_touch_hair.max.fbx",
+  "m_sit_table_idle_waiting_01": "Animations/all_animations_max_motextr_static/m_sit_table_idle_waiting_01.max.fbx",
+  "m_sit_table_idle_yawn": "Animations/all_animations_max_motextr_static/m_sit_table_idle_yawn.max.fbx",
+  "m_take_picture": "Animations/all_animations_max_motextr_static/m_take_picture.max.fbx",
+  "m_trolley_idle": "Animations/all_animations_max_motextr_static/m_trolley_idle.max.fbx",
+  "m_try_door_inwards": "Animations/all_animations_max_motextr_static/m_try_door_inwards.max.fbx",
+  "m_try_door_outwards": "Animations/all_animations_max_motextr_static/m_try_door_outwards.max.fbx",
+  "m_umbrella_idle_01": "Animations/all_animations_max_motextr_static/m_umbrella_idle_01.max.fbx",
+  "m_umbrella_idle_02": "Animations/all_animations_max_motextr_static/m_umbrella_idle_02.max.fbx",
+  "m_wave_01": "Animations/all_animations_max_motextr_static/m_wave_01.max.fbx",
+  "m_wave_02": "Animations/all_animations_max_motextr_static/m_wave_02.max.fbx",
+  "m_work_mid": "Animations/all_animations_max_motextr_static/m_work_mid.max.fbx",
+  "m_work_table": "Animations/all_animations_max_motextr_static/m_work_table.max.fbx",
+  "f_run_extremefemale": "Animations/all_animations_max_motextr_xy/f_run_extremefemale.max.fbx",
+  "f_run_fast_01": "Animations/all_animations_max_motextr_xy/f_run_fast_01.max.fbx",
+  "f_run_funny_01": "Animations/all_animations_max_motextr_xy/f_run_funny_01.max.fbx",
+  "f_run_funny_02": "Animations/all_animations_max_motextr_xy/f_run_funny_02.max.fbx",
+  "f_run_injured": "Animations/all_animations_max_motextr_xy/f_run_injured.max.fbx",
+  "f_run_neutral": "Animations/all_animations_max_motextr_xy/f_run_neutral.max.fbx",
+  "f_run_neutral_01": "Animations/all_animations_max_motextr_xy/f_run_neutral_01.max.fbx",
+  "f_run_neutral_02": "Animations/all_animations_max_motextr_xy/f_run_neutral_02.max.fbx",
+  "f_run_slow_01": "Animations/all_animations_max_motextr_xy/f_run_slow_01.max.fbx",
+  "f_run_slow_02": "Animations/all_animations_max_motextr_xy/f_run_slow_02.max.fbx",
+  "f_run_start": "Animations/all_animations_max_motextr_xy/f_run_start.max.fbx",
+  "f_run_stop": "Animations/all_animations_max_motextr_xy/f_run_stop.max.fbx",
+  "f_run_to_walk": "Animations/all_animations_max_motextr_xy/f_run_to_walk.max.fbx",
+  "f_walk_bruised": "Animations/all_animations_max_motextr_xy/f_walk_bruised.max.fbx",
+  "f_walk_cool_01": "Animations/all_animations_max_motextr_xy/f_walk_cool_01.max.fbx",
+  "f_walk_cool_02": "Animations/all_animations_max_motextr_xy/f_walk_cool_02.max.fbx",
+  "f_walk_drunk": "Animations/all_animations_max_motextr_xy/f_walk_drunk.max.fbx",
+  "f_walk_extremefemale": "Animations/all_animations_max_motextr_xy/f_walk_extremefemale.max.fbx",
+  "f_walk_fast_01": "Animations/all_animations_max_motextr_xy/f_walk_fast_01.max.fbx",
+  "f_walk_fast_02": "Animations/all_animations_max_motextr_xy/f_walk_fast_02.max.fbx",
+  "f_walk_fast_03": "Animations/all_animations_max_motextr_xy/f_walk_fast_03.max.fbx",
+  "f_walk_funny_01": "Animations/all_animations_max_motextr_xy/f_walk_funny_01.max.fbx",
+  "f_walk_funny_02": "Animations/all_animations_max_motextr_xy/f_walk_funny_02.max.fbx",
+  "f_walk_injured": "Animations/all_animations_max_motextr_xy/f_walk_injured.max.fbx",
+  "f_walk_neutral": "Animations/all_animations_max_motextr_xy/f_walk_neutral.max.fbx",
+  "f_walk_neutral_01": "Animations/all_animations_max_motextr_xy/f_walk_neutral_01.max.fbx",
+  "f_walk_neutral_02": "Animations/all_animations_max_motextr_xy/f_walk_neutral_02.max.fbx",
+  "f_walk_neutral_03": "Animations/all_animations_max_motextr_xy/f_walk_neutral_03.max.fbx",
+  "f_walk_neutral_04": "Animations/all_animations_max_motextr_xy/f_walk_neutral_04.max.fbx",
+  "f_walk_self-assured": "Animations/all_animations_max_motextr_xy/f_walk_self-assured.max.fbx",
+  "f_walk_slow_01": "Animations/all_animations_max_motextr_xy/f_walk_slow_01.max.fbx",
+  "f_walk_slow_02": "Animations/all_animations_max_motextr_xy/f_walk_slow_02.max.fbx",
+  "f_walk_start": "Animations/all_animations_max_motextr_xy/f_walk_start.max.fbx",
+  "f_walk_stop": "Animations/all_animations_max_motextr_xy/f_walk_stop.max.fbx",
+  "f_walk_stroll_01": "Animations/all_animations_max_motextr_xy/f_walk_stroll_01.max.fbx",
+  "f_walk_stroll_02": "Animations/all_animations_max_motextr_xy/f_walk_stroll_02.max.fbx",
+  "f_walk_to_run": "Animations/all_animations_max_motextr_xy/f_walk_to_run.max.fbx",
+  "m_cheer_02": "Animations/all_animations_max_motextr_xy/m_cheer_02.max.fbx",
+  "m_crouch_in": "Animations/all_animations_max_motextr_xy/m_crouch_in.max.fbx",
+  "m_crouch_out": "Animations/all_animations_max_motextr_xy/m_crouch_out.max.fbx",
+  "m_run_fast_01": "Animations/all_animations_max_motextr_xy/m_run_fast_01.max.fbx",
+  "m_run_fast_02": "Animations/all_animations_max_motextr_xy/m_run_fast_02.max.fbx",
+  "m_run_funny_02": "Animations/all_animations_max_motextr_xy/m_run_funny_02.max.fbx",
+  "m_run_injured": "Animations/all_animations_max_motextr_xy/m_run_injured.max.fbx",
+  "m_run_neutral": "Animations/all_animations_max_motextr_xy/m_run_neutral.max.fbx",
+  "m_run_neutral_01": "Animations/all_animations_max_motextr_xy/m_run_neutral_01.max.fbx",
+  "m_run_neutral_02": "Animations/all_animations_max_motextr_xy/m_run_neutral_02.max.fbx",
+  "m_run_slow_01": "Animations/all_animations_max_motextr_xy/m_run_slow_01.max.fbx",
+  "m_run_slow_02": "Animations/all_animations_max_motextr_xy/m_run_slow_02.max.fbx",
+  "m_run_start": "Animations/all_animations_max_motextr_xy/m_run_start.max.fbx",
+  "m_run_stop": "Animations/all_animations_max_motextr_xy/m_run_stop.max.fbx",
+  "m_run_to_walk": "Animations/all_animations_max_motextr_xy/m_run_to_walk.max.fbx",
+  "m_walk_bruised": "Animations/all_animations_max_motextr_xy/m_walk_bruised.max.fbx",
+  "m_walk_cool_01": "Animations/all_animations_max_motextr_xy/m_walk_cool_01.max.fbx",
+  "m_walk_cool_02": "Animations/all_animations_max_motextr_xy/m_walk_cool_02.max.fbx",
+  "m_walk_drunk": "Animations/all_animations_max_motextr_xy/m_walk_drunk.max.fbx",
+  "m_walk_fast_01": "Animations/all_animations_max_motextr_xy/m_walk_fast_01.max.fbx",
+  "m_walk_fast_02": "Animations/all_animations_max_motextr_xy/m_walk_fast_02.max.fbx",
+  "m_walk_funny_01": "Animations/all_animations_max_motextr_xy/m_walk_funny_01.max.fbx",
+  "m_walk_funny_02": "Animations/all_animations_max_motextr_xy/m_walk_funny_02.max.fbx",
+  "m_walk_neutral": "Animations/all_animations_max_motextr_xy/m_walk_neutral.max.fbx",
+  "m_walk_neutral_01": "Animations/all_animations_max_motextr_xy/m_walk_neutral_01.max.fbx",
+  "m_walk_neutral_02": "Animations/all_animations_max_motextr_xy/m_walk_neutral_02.max.fbx",
+  "m_walk_neutral_03": "Animations/all_animations_max_motextr_xy/m_walk_neutral_03.max.fbx",
+  "m_walk_slow_01": "Animations/all_animations_max_motextr_xy/m_walk_slow_01.max.fbx",
+  "m_walk_slow_02": "Animations/all_animations_max_motextr_xy/m_walk_slow_02.max.fbx",
+  "m_walk_start": "Animations/all_animations_max_motextr_xy/m_walk_start.max.fbx",
+  "m_walk_stop": "Animations/all_animations_max_motextr_xy/m_walk_stop.max.fbx",
+  "m_walk_stroll_01": "Animations/all_animations_max_motextr_xy/m_walk_stroll_01.max.fbx",
+  "m_walk_stroll_02": "Animations/all_animations_max_motextr_xy/m_walk_stroll_02.max.fbx",
+  "m_walk_to_run": "Animations/all_animations_max_motextr_xy/m_walk_to_run.max.fbx",
+  "f_cell_phone_talk_01": "Animations/all_animations_max_motextr_xyz/f_cell_phone_talk_01.max.fbx",
+  "f_cell_phone_talk_02": "Animations/all_animations_max_motextr_xyz/f_cell_phone_talk_02.max.fbx",
+  "f_gestic_presentation_left_02": "Animations/all_animations_max_motextr_xyz/f_gestic_presentation_left_02.max.fbx",
+  "f_gestic_presentation_right_02": "Animations/all_animations_max_motextr_xyz/f_gestic_presentation_right_02.max.fbx",
+  "f_gestic_talk_angry_02": "Animations/all_animations_max_motextr_xyz/f_gestic_talk_angry_02.max.fbx",
+  "f_gestic_talk_neutral_04": "Animations/all_animations_max_motextr_xyz/f_gestic_talk_neutral_04.max.fbx",
+  "f_gestic_talk_neutral_05": "Animations/all_animations_max_motextr_xyz/f_gestic_talk_neutral_05.max.fbx",
+  "f_idle_angry_02": "Animations/all_animations_max_motextr_xyz/f_idle_angry_02.max.fbx",
+  "f_idle_waiting_02": "Animations/all_animations_max_motextr_xyz/f_idle_waiting_02.max.fbx",
+  "f_sit_down_chair_01": "Animations/all_animations_max_motextr_xyz/f_sit_down_chair_01.max.fbx",
+  "f_sit_down_chair_02": "Animations/all_animations_max_motextr_xyz/f_sit_down_chair_02.max.fbx",
+  "f_sit_down_chair_left": "Animations/all_animations_max_motextr_xyz/f_sit_down_chair_left.max.fbx",
+  "f_sit_down_chair_right": "Animations/all_animations_max_motextr_xyz/f_sit_down_chair_right.max.fbx",
+  "f_sit_down_table_left": "Animations/all_animations_max_motextr_xyz/f_sit_down_table_left.max.fbx",
+  "f_sit_down_table_right": "Animations/all_animations_max_motextr_xyz/f_sit_down_table_right.max.fbx",
+  "f_sit_stand_up_chair_01": "Animations/all_animations_max_motextr_xyz/f_sit_stand_up_chair_01.max.fbx",
+  "f_sit_stand_up_chair_left": "Animations/all_animations_max_motextr_xyz/f_sit_stand_up_chair_left.max.fbx",
+  "f_sit_stand_up_chair_right": "Animations/all_animations_max_motextr_xyz/f_sit_stand_up_chair_right.max.fbx",
+  "f_sit_stand_up_table_left": "Animations/all_animations_max_motextr_xyz/f_sit_stand_up_table_left.max.fbx",
+  "f_sit_stand_up_table_right": "Animations/all_animations_max_motextr_xyz/f_sit_stand_up_table_right.max.fbx",
+  "f_social_loafing_left": "Animations/all_animations_max_motextr_xyz/f_social loafing_left.max.fbx",
+  "f_social_loafing_right": "Animations/all_animations_max_motextr_xyz/f_social loafing_right.max.fbx",
+  "f_turn_left_120": "Animations/all_animations_max_motextr_xyz/f_turn_left_120.max.fbx",
+  "f_turn_left_120_to_walk": "Animations/all_animations_max_motextr_xyz/f_turn_left_120_to_walk.max.fbx",
+  "f_turn_left_180": "Animations/all_animations_max_motextr_xyz/f_turn_left_180.max.fbx",
+  "f_turn_left_180_to_walk": "Animations/all_animations_max_motextr_xyz/f_turn_left_180_to_walk.max.fbx",
+  "f_turn_left_60": "Animations/all_animations_max_motextr_xyz/f_turn_left_60.max.fbx",
+  "f_turn_left_60_to_walk": "Animations/all_animations_max_motextr_xyz/f_turn_left_60_to_walk.max.fbx",
+  "f_turn_left_90": "Animations/all_animations_max_motextr_xyz/f_turn_left_90.max.fbx",
+  "f_turn_right_120": "Animations/all_animations_max_motextr_xyz/f_turn_right_120.max.fbx",
+  "f_turn_right_120_to_walk": "Animations/all_animations_max_motextr_xyz/f_turn_right_120_to_walk.max.fbx",
+  "f_turn_right_180": "Animations/all_animations_max_motextr_xyz/f_turn_right_180.max.fbx",
+  "f_turn_right_180_to_walk": "Animations/all_animations_max_motextr_xyz/f_turn_right_180_to_walk.max.fbx",
+  "f_turn_right_60": "Animations/all_animations_max_motextr_xyz/f_turn_right_60.max.fbx",
+  "f_turn_right_60_to_walk": "Animations/all_animations_max_motextr_xyz/f_turn_right_60_to_walk.max.fbx",
+  "f_turn_right_90": "Animations/all_animations_max_motextr_xyz/f_turn_right_90.max.fbx",
+  "f_waiting_walk": "Animations/all_animations_max_motextr_xyz/f_waiting_walk.max.fbx",
+  "m_cell_phone_talk_02": "Animations/all_animations_max_motextr_xyz/m_cell_phone_talk_02.max.fbx",
+  "m_dancing_sexy": "Animations/all_animations_max_motextr_xyz/m_dancing_sexy.max.fbx",
+  "m_gestic_presentation_left_02": "Animations/all_animations_max_motextr_xyz/m_gestic_presentation_left_02.max.fbx",
+  "m_gestic_presentation_right_02": "Animations/all_animations_max_motextr_xyz/m_gestic_presentation_right_02.max.fbx",
+  "m_gestic_talk_angry_01": "Animations/all_animations_max_motextr_xyz/m_gestic_talk_angry_01.max.fbx",
+  "m_gestic_talk_angry_02": "Animations/all_animations_max_motextr_xyz/m_gestic_talk_angry_02.max.fbx",
+  "m_gestic_talk_excited_02": "Animations/all_animations_max_motextr_xyz/m_gestic_talk_excited_02.max.fbx",
+  "m_gestic_talk_neutral_04": "Animations/all_animations_max_motextr_xyz/m_gestic_talk_neutral_04.max.fbx",
+  "m_gestic_talk_neutral_05": "Animations/all_animations_max_motextr_xyz/m_gestic_talk_neutral_05.max.fbx",
+  "m_gestic_talk_self_assured_01": "Animations/all_animations_max_motextr_xyz/m_gestic_talk_self_assured_01.max.fbx",
+  "m_gestic_talk_self_assured_02": "Animations/all_animations_max_motextr_xyz/m_gestic_talk_self_assured_02.max.fbx",
+  "m_sit_down_chair_01": "Animations/all_animations_max_motextr_xyz/m_sit_down_chair_01.max.fbx",
+  "m_sit_down_chair_02": "Animations/all_animations_max_motextr_xyz/m_sit_down_chair_02.max.fbx",
+  "m_sit_down_chair_left": "Animations/all_animations_max_motextr_xyz/m_sit_down_chair_left.max.fbx",
+  "m_sit_down_chair_right": "Animations/all_animations_max_motextr_xyz/m_sit_down_chair_right.max.fbx",
+  "m_sit_down_table_left": "Animations/all_animations_max_motextr_xyz/m_sit_down_table_left.max.fbx",
+  "m_sit_down_table_right": "Animations/all_animations_max_motextr_xyz/m_sit_down_table_right.max.fbx",
+  "m_sit_stand_up_chair_01": "Animations/all_animations_max_motextr_xyz/m_sit_stand_up_chair_01.max.fbx",
+  "m_sit_stand_up_chair_left": "Animations/all_animations_max_motextr_xyz/m_sit_stand_up_chair_left.max.fbx",
+  "m_sit_stand_up_chair_right": "Animations/all_animations_max_motextr_xyz/m_sit_stand_up_chair_right.max.fbx",
+  "m_sit_stand_up_table_left": "Animations/all_animations_max_motextr_xyz/m_sit_stand_up_table_left.max.fbx",
+  "m_sit_stand_up_table_right": "Animations/all_animations_max_motextr_xyz/m_sit_stand_up_table_right.max.fbx",
+  "m_turn_left_120": "Animations/all_animations_max_motextr_xyz/m_turn_left_120.max.fbx",
+  "m_turn_left_120_to_walk": "Animations/all_animations_max_motextr_xyz/m_turn_left_120_to_walk.max.fbx",
+  "m_turn_left_180": "Animations/all_animations_max_motextr_xyz/m_turn_left_180.max.fbx",
+  "m_turn_left_180_to_walk": "Animations/all_animations_max_motextr_xyz/m_turn_left_180_to_walk.max.fbx",
+  "m_turn_left_60": "Animations/all_animations_max_motextr_xyz/m_turn_left_60.max.fbx",
+  "m_turn_left_60_to_walk": "Animations/all_animations_max_motextr_xyz/m_turn_left_60_to_walk.max.fbx",
+  "m_turn_left_90": "Animations/all_animations_max_motextr_xyz/m_turn_left_90.max.fbx",
+  "m_turn_right_120": "Animations/all_animations_max_motextr_xyz/m_turn_right_120.max.fbx",
+  "m_turn_right_120_to_walk": "Animations/all_animations_max_motextr_xyz/m_turn_right_120_to_walk.max.fbx",
+  "m_turn_right_180": "Animations/all_animations_max_motextr_xyz/m_turn_right_180.max.fbx",
+  "m_turn_right_180_to_walk": "Animations/all_animations_max_motextr_xyz/m_turn_right_180_to_walk.max.fbx",
+  "m_turn_right_60": "Animations/all_animations_max_motextr_xyz/m_turn_right_60.max.fbx",
+  "m_turn_right_60_to_walk": "Animations/all_animations_max_motextr_xyz/m_turn_right_60_to_walk.max.fbx",
+  "m_turn_right_90": "Animations/all_animations_max_motextr_xyz/m_turn_right_90.max.fbx",
+  "m_waiting_walk": "Animations/all_animations_max_motextr_xyz/m_waiting_walk.max.fbx"
+ },
+ "rest": {
+  "Hips": [
+   0.0,
+   -0.70711,
+   -0.0,
+   -0.70711,
+   0.0,
+   0.0,
+   0.8952
+  ],
+  "Spine": [
+   0.01574,
+   0.70693,
+   0.01574,
+   0.70693,
+   -0.0,
+   0.0016,
+   1.0154
+  ],
+  "Spine1": [
+   0.02541,
+   0.70665,
+   0.02541,
+   0.70665,
+   -0.0,
+   0.0086,
+   1.1685
+  ],
+  "Spine2": [
+   0.01441,
+   0.70696,
+   0.0144,
+   0.70696,
+   -0.0,
+   0.0197,
+   1.3212
+  ],
+  "Neck": [
+   0.10489,
+   -0.69928,
+   0.10489,
+   -0.69928,
+   -0.0,
+   0.0122,
+   1.5208
+  ],
+  "Head": [
+   0.05361,
+   -0.70507,
+   0.05361,
+   -0.70507,
+   -0.0,
+   -0.0081,
+   1.5871
+  ],
+  "LeftShoulder": [
+   0.99348,
+   -0.02188,
+   0.11151,
+   0.00879,
+   0.0728,
+   0.0236,
+   1.4594
+  ],
+  "LeftArm": [
+   0.92524,
+   0.06278,
+   0.37234,
+   -0.03694,
+   0.2104,
+   0.0254,
+   1.4281
+  ],
+  "LeftForeArm": [
+   0.90359,
+   -0.00504,
+   0.37756,
+   -0.20234,
+   0.4161,
+   0.0192,
+   1.2299
+  ],
+  "LeftHand": [
+   0.62999,
+   -0.63326,
+   0.41972,
+   0.16105,
+   0.5876,
+   -0.0809,
+   1.0456
+  ],
+  "RightShoulder": [
+   0.11151,
+   0.00879,
+   0.99348,
+   -0.02188,
+   -0.0728,
+   0.0236,
+   1.4594
+  ],
+  "RightArm": [
+   0.37234,
+   -0.03694,
+   0.92524,
+   0.06278,
+   -0.2104,
+   0.0254,
+   1.4281
+  ],
+  "RightForeArm": [
+   0.37756,
+   -0.20234,
+   0.90359,
+   -0.00504,
+   -0.4161,
+   0.0192,
+   1.2299
+  ],
+  "RightHand": [
+   0.41972,
+   0.16105,
+   0.62999,
+   -0.63326,
+   -0.5876,
+   -0.0809,
+   1.0456
+  ],
+  "LeftUpLeg": [
+   0.11489,
+   0.71642,
+   0.08108,
+   -0.68335,
+   0.0884,
+   0.0,
+   0.8952
+  ],
+  "LeftLeg": [
+   0.07252,
+   0.71005,
+   0.12511,
+   -0.68914,
+   0.1095,
+   -0.0163,
+   0.497
+  ],
+  "LeftFoot": [
+   0.09455,
+   0.70214,
+   0.08205,
+   -0.70095,
+   0.117,
+   0.0145,
+   0.1016
+  ],
+  "LeftToeBase": [
+   0.5625,
+   0.55451,
+   -0.43847,
+   -0.42879,
+   0.1511,
+   -0.1193,
+   0.0024
+  ],
+  "RightUpLeg": [
+   0.08108,
+   -0.68335,
+   0.11489,
+   0.71642,
+   -0.0884,
+   -0.0,
+   0.8952
+  ],
+  "RightLeg": [
+   0.12511,
+   -0.68914,
+   0.07252,
+   0.71005,
+   -0.1095,
+   -0.0163,
+   0.497
+  ],
+  "RightFoot": [
+   0.08205,
+   -0.70095,
+   0.09455,
+   0.70214,
+   -0.117,
+   0.0145,
+   0.1016
+  ],
+  "RightToeBase": [
+   0.43847,
+   0.42879,
+   -0.5625,
+   -0.55451,
+   -0.1511,
+   -0.1193,
+   0.0024
+  ],
+  "LeftHandMiddle1": [
+   0.51741,
+   -0.64252,
+   0.46223,
+   0.32526,
+   0.6464,
+   -0.1112,
+   0.9765
+  ],
+  "RightHandMiddle1": [
+   0.46223,
+   0.32526,
+   0.51741,
+   -0.64252,
+   -0.6464,
+   -0.1112,
+   0.9765
+  ]
+ },
+ "bare": {
+  "business_female_01": "f",
+  "business_female_02": "fh",
+  "business_female_03": "Lsf",
+  "business_female_04": "nf",
+  "construction_female_01": "gh",
+  "construction_male_04": "a",
+  "construction_male_08": "g",
+  "female_adult_01": "anhf",
+  "female_adult_02": "lfn",
+  "female_adult_03": "anf",
+  "female_adult_04": "nh",
+  "female_adult_05": "fs",
+  "female_adult_06": "sF",
+  "female_adult_07": "n",
+  "female_adult_08": "an",
+  "female_adult_09": "nf",
+  "female_adult_10": "f",
+  "female_adult_11": "ln",
+  "female_adult_12": "ln",
+  "female_adult_13": "anh",
+  "female_adult_14": "ns",
+  "female_adult_15": "lnh",
+  "female_adult_17": "anhf",
+  "female_child_01": "h",
+  "female_child_02": "f",
+  "female_party_02": "alfn",
+  "fire_female_01": "g",
+  "fire_female_02": "g",
+  "fire_female_03": "g",
+  "fire_male_01": "g",
+  "fire_male_02": "g",
+  "fire_male_03": "g",
+  "fire_male_04": "g",
+  "fire_male_05": "g",
+  "fire_male_06": "g",
+  "fire_male_07": "g",
+  "gardener_male_01": "g",
+  "male_adult_01": "aL",
+  "male_adult_06": "a",
+  "male_adult_08": "a",
+  "male_adult_09": "a",
+  "male_adult_11": "a",
+  "male_adult_15": "f",
+  "male_adult_16": "ah",
+  "male_adult_19": "f",
+  "male_adult_20": "a",
+  "male_child_02": "aLf",
+  "medical_female_01": "an",
+  "medical_female_02": "n",
+  "medical_male_04": "an",
+  "medical_male_05": "a",
+  "military_female_01": "g",
+  "military_female_02": "g",
+  "military_male_01": "g",
+  "military_male_03": "agc",
+  "military_male_04": "g",
+  "pilot_female_02": "a",
+  "pilot_male_03": "a",
+  "police_female_01": "g",
+  "police_male_02": "g",
+  "police_male_04": "a",
+  "police_male_05": "a",
+  "police_male_06": "a",
+  "sports_female_02": "an",
+  "sports_male_02": "al",
+  "sports_male_03": "al",
+  "sports_male_04": "aln",
+  "male_adult_02": "s",
+  "police_male_01": "c",
+  "security_male_01": "c"
+ },
+ "takes": {
+  "f_cell_phone_textmessage": [
+   20.53,
+   0
+  ],
+  "f_cheer_01": [
+   15.3,
+   0
+  ],
+  "f_cheer_02": [
+   18.37,
+   0
+  ],
+  "f_cheer_03": [
+   3.17,
+   0
+  ],
+  "f_cheer_04": [
+   6.67,
+   0
+  ],
+  "f_cheer_05": [
+   6.67,
+   0
+  ],
+  "f_claphands_01": [
+   15.93,
+   0
+  ],
+  "f_claphands_02": [
+   20.37,
+   0
+  ],
+  "f_crouch_gestic": [
+   23.57,
+   0
+  ],
+  "f_crouch_idle": [
+   9.93,
+   0
+  ],
+  "f_crouch_in": [
+   2.5,
+   0
+  ],
+  "f_crouch_out": [
+   2.67,
+   0
+  ],
+  "f_dancing_affective": [
+   30.9,
+   0
+  ],
+  "f_dancing_aggressive": [
+   24.33,
+   0
+  ],
+  "f_dancing_cool": [
+   23.57,
+   0
+  ],
+  "f_dancing_neutral": [
+   24.97,
+   0
+  ],
+  "f_dancing_silly": [
+   34.77,
+   0
+  ],
+  "f_documentfile_idle": [
+   26.67,
+   0
+  ],
+  "f_documents_check": [
+   12.13,
+   0
+  ],
+  "f_documents_idle": [
+   27.33,
+   0
+  ],
+  "f_documents_in": [
+   3.33,
+   0.11
+  ],
+  "f_documents_note": [
+   8.67,
+   0
+  ],
+  "f_documents_out": [
+   3.33,
+   0.11
+  ],
+  "f_documents_take": [
+   7.63,
+   0
+  ],
+  "f_drink_drinking": [
+   11.9,
+   0
+  ],
+  "f_drink_idle": [
+   29.73,
+   0
+  ],
+  "f_gestic_laugh_extreme": [
+   21.5,
+   0
+  ],
+  "f_gestic_laugh_loud": [
+   10.33,
+   0
+  ],
+  "f_gestic_laugh_low": [
+   12.0,
+   0
+  ],
+  "f_gestic_listen_accept_01": [
+   2.03,
+   0
+  ],
+  "f_gestic_listen_accept_02": [
+   2.13,
+   0
+  ],
+  "f_gestic_listen_accept_03": [
+   4.4,
+   0
+  ],
+  "f_gestic_listen_accept_04": [
+   5.27,
+   0
+  ],
+  "f_gestic_listen_accept_05": [
+   15.4,
+   0
+  ],
+  "f_gestic_listen_angry_01": [
+   27.93,
+   0
+  ],
+  "f_gestic_listen_deny_01": [
+   3.17,
+   0
+  ],
+  "f_gestic_listen_deny_02": [
+   2.83,
+   0
+  ],
+  "f_gestic_listen_deny_03": [
+   1.97,
+   0
+  ],
+  "f_gestic_listen_deny_04": [
+   3.5,
+   0
+  ],
+  "f_gestic_listen_deny_05": [
+   15.33,
+   0
+  ],
+  "f_gestic_listen_excited_01": [
+   29.0,
+   0
+  ],
+  "f_gestic_listen_left_01": [
+   30.7,
+   0
+  ],
+  "f_gestic_listen_nervous_01": [
+   27.0,
+   0
+  ],
+  "f_gestic_listen_neutral_01": [
+   21.43,
+   0
+  ],
+  "f_gestic_listen_neutral_02": [
+   23.4,
+   0
+  ],
+  "f_gestic_listen_neutral_03": [
+   19.67,
+   0
+  ],
+  "f_gestic_listen_relaxed_01": [
+   29.0,
+   0
+  ],
+  "f_gestic_listen_right_01": [
+   31.37,
+   0
+  ],
+  "f_gestic_listen_sad_01": [
+   21.43,
+   0
+  ],
+  "f_gestic_listen_self-assured_01": [
+   27.63,
+   0
+  ],
+  "f_gestic_presentation_left_01": [
+   16.0,
+   0
+  ],
+  "f_gestic_presentation_right_01": [
+   14.17,
+   0
+  ],
+  "f_gestic_shrug_01": [
+   1.83,
+   0
+  ],
+  "f_gestic_shrug_02": [
+   4.67,
+   0
+  ],
+  "f_gestic_talk_angry_01": [
+   32.77,
+   0
+  ],
+  "f_gestic_talk_cool": [
+   31.57,
+   0
+  ],
+  "f_gestic_talk_excited_01": [
+   29.03,
+   0
+  ],
+  "f_gestic_talk_excited_02": [
+   29.33,
+   0
+  ],
+  "f_gestic_talk_femalestressed_01": [
+   42.2,
+   0
+  ],
+  "f_gestic_talk_left_01": [
+   31.37,
+   0
+  ],
+  "f_gestic_talk_nervous_01": [
+   28.97,
+   0
+  ],
+  "f_gestic_talk_nervous_02": [
+   25.47,
+   0
+  ],
+  "f_gestic_talk_neutral_01": [
+   27.33,
+   0
+  ],
+  "f_gestic_talk_neutral_02": [
+   27.67,
+   0
+  ],
+  "f_gestic_talk_neutral_03": [
+   34.73,
+   0
+  ],
+  "f_gestic_talk_relaxed_01": [
+   27.5,
+   0
+  ],
+  "f_gestic_talk_relaxed_02": [
+   27.5,
+   0
+  ],
+  "f_gestic_talk_right_01": [
+   30.83,
+   0
+  ],
+  "f_gestic_talk_sad_01": [
+   29.33,
+   0
+  ],
+  "f_gestic_talk_self-assured_01": [
+   32.6,
+   0
+  ],
+  "f_gestic_talk_self-assured_02": [
+   31.67,
+   0
+  ],
+  "f_gestic_thoughtful_01": [
+   9.43,
+   0
+  ],
+  "f_headphones_idle": [
+   33.0,
+   0
+  ],
+  "f_hold_bag_idle_01": [
+   25.47,
+   0
+  ],
+  "f_hold_bag_listen": [
+   33.37,
+   0
+  ],
+  "f_hold_bag_talk": [
+   40.3,
+   0
+  ],
+  "f_idle_angry_01": [
+   23.83,
+   0
+  ],
+  "f_idle_breathe_01": [
+   2.67,
+   0
+  ],
+  "f_idle_breathe_02": [
+   10.0,
+   0
+  ],
+  "f_idle_breathe_03": [
+   11.67,
+   0
+  ],
+  "f_idle_cough_01": [
+   3.67,
+   0
+  ],
+  "f_idle_cough_02": [
+   4.0,
+   0
+  ],
+  "f_idle_drunk_01": [
+   30.37,
+   0
+  ],
+  "f_idle_dust_01": [
+   4.8,
+   0
+  ],
+  "f_idle_finger_nail_01": [
+   5.43,
+   0
+  ],
+  "f_idle_look_around_01": [
+   4.47,
+   0
+  ],
+  "f_idle_look_around_02": [
+   3.67,
+   0
+  ],
+  "f_idle_look_around_03": [
+   4.13,
+   0
+  ],
+  "f_idle_move_01": [
+   6.67,
+   0
+  ],
+  "f_idle_move_leg_01": [
+   10.73,
+   0
+  ],
+  "f_idle_nervous_01": [
+   46.17,
+   0
+  ],
+  "f_idle_nervous_02": [
+   46.17,
+   0
+  ],
+  "f_idle_nervous_03": [
+   6.67,
+   0
+  ],
+  "f_idle_neutral_01": [
+   15.53,
+   0
+  ],
+  "f_idle_neutral_02": [
+   11.23,
+   0
+  ],
+  "f_idle_neutral_03": [
+   16.67,
+   0
+  ],
+  "f_idle_neutral_04": [
+   30.33,
+   0
+  ],
+  "f_idle_neutral_05": [
+   32.73,
+   0
+  ],
+  "f_idle_neutral_06": [
+   47.1,
+   0
+  ],
+  "f_idle_neutral_07": [
+   48.13,
+   0
+  ],
+  "f_idle_neutral_08": [
+   29.73,
+   0
+  ],
+  "f_idle_neutral_09": [
+   7.97,
+   0
+  ],
+  "f_idle_roll_head_01": [
+   8.7,
+   0
+  ],
+  "f_idle_roll_head_02": [
+   4.6,
+   0
+  ],
+  "f_idle_scratch_head_01": [
+   4.0,
+   0
+  ],
+  "f_idle_shake_arms_01": [
+   4.67,
+   0
+  ],
+  "f_idle_shake_leg_01": [
+   6.67,
+   0
+  ],
+  "f_idle_stretch_arms_01": [
+   7.3,
+   0
+  ],
+  "f_idle_touch_face_01": [
+   5.57,
+   0
+  ],
+  "f_idle_touch_hair_01": [
+   4.83,
+   0
+  ],
+  "f_idle_waiting_01": [
+   47.5,
+   0
+  ],
+  "f_idle_yawn_01": [
+   6.47,
+   0
+  ],
+  "f_invite_sit": [
+   4.17,
+   0
+  ],
+  "f_knock_door": [
+   3.17,
+   0
+  ],
+  "f_listen_door": [
+   7.33,
+   0
+  ],
+  "f_moderate_01": [
+   30.87,
+   0
+  ],
+  "f_moderate_02": [
+   29.87,
+   0
+  ],
+  "f_newspaper_arm_idle": [
+   26.67,
+   0
+  ],
+  "f_newspaper_hand_idle": [
+   34.57,
+   0
+  ],
+  "f_sit_chair_breathe_01": [
+   19.2,
+   0
+  ],
+  "f_sit_chair_gestic_shrug_01": [
+   1.47,
+   0
+  ],
+  "f_sit_chair_gestic_shrug_02": [
+   3.43,
+   0
+  ],
+  "f_sit_chair_gestic_thoughtful": [
+   8.9,
+   0
+  ],
+  "f_sit_chair_idle_cough": [
+   3.5,
+   0
+  ],
+  "f_sit_chair_idle_dust": [
+   4.5,
+   0
+  ],
+  "f_sit_chair_idle_finger_nail": [
+   6.83,
+   0
+  ],
+  "f_sit_chair_idle_look_around": [
+   7.17,
+   0
+  ],
+  "f_sit_chair_idle_neutral_01": [
+   33.23,
+   0
+  ],
+  "f_sit_chair_idle_neutral_02": [
+   34.73,
+   0
+  ],
+  "f_sit_chair_idle_relaxed_01": [
+   37.43,
+   0
+  ],
+  "f_sit_chair_idle_roll_head": [
+   7.6,
+   0
+  ],
+  "f_sit_chair_idle_scratch_head": [
+   4.17,
+   0
+  ],
+  "f_sit_chair_idle_touch_face": [
+   4.47,
+   0
+  ],
+  "f_sit_chair_idle_touch_hair": [
+   5.5,
+   0
+  ],
+  "f_sit_chair_idle_waiting_01": [
+   26.17,
+   0
+  ],
+  "f_sit_chair_idle_waiting_02": [
+   27.17,
+   0
+  ],
+  "f_sit_chair_idle_yawn": [
+   7.4,
+   0
+  ],
+  "f_sit_table_breathe_01": [
+   19.2,
+   0
+  ],
+  "f_sit_table_gestic_shrug_01": [
+   1.33,
+   0
+  ],
+  "f_sit_table_gestic_shrug_02": [
+   4.1,
+   0
+  ],
+  "f_sit_table_gestic_thoughtful": [
+   15.13,
+   0
+  ],
+  "f_sit_table_idle_cough": [
+   3.07,
+   0
+  ],
+  "f_sit_table_idle_dust": [
+   4.0,
+   0
+  ],
+  "f_sit_table_idle_look_around": [
+   4.0,
+   0
+  ],
+  "f_sit_table_idle_neutral_01": [
+   26.23,
+   0
+  ],
+  "f_sit_table_idle_neutral_02": [
+   22.27,
+   0
+  ],
+  "f_sit_table_idle_relaxed_01": [
+   27.67,
+   0
+  ],
+  "f_sit_table_idle_roll_head": [
+   7.1,
+   0
+  ],
+  "f_sit_table_idle_scratch_head": [
+   3.27,
+   0
+  ],
+  "f_sit_table_idle_stretch_arms": [
+   7.73,
+   0
+  ],
+  "f_sit_table_idle_touch_face": [
+   4.33,
+   0
+  ],
+  "f_sit_table_idle_touch_hair": [
+   6.13,
+   0
+  ],
+  "f_sit_table_idle_waiting_01": [
+   25.53,
+   0
+  ],
+  "f_sit_table_idle_yawn": [
+   7.13,
+   0
+  ],
+  "f_take_picture": [
+   8.43,
+   0
+  ],
+  "f_trolley_idle": [
+   24.73,
+   0
+  ],
+  "f_trolley_listen": [
+   33.93,
+   0
+  ],
+  "f_trolley_talk": [
+   31.47,
+   0.05
+  ],
+  "f_try_door_inwards": [
+   9.0,
+   0
+  ],
+  "f_try_door_outwards": [
+   7.53,
+   0
+  ],
+  "f_umbrella_idle_01": [
+   32.73,
+   0
+  ],
+  "f_umbrella_idle_02": [
+   34.57,
+   0
+  ],
+  "f_umbrella_listen_01": [
+   32.73,
+   0
+  ],
+  "f_umbrella_talk_01": [
+   32.53,
+   0
+  ],
+  "f_wave_01": [
+   5.53,
+   0
+  ],
+  "f_wave_02": [
+   8.4,
+   0
+  ],
+  "f_work_mid": [
+   22.53,
+   0
+  ],
+  "f_work_table": [
+   28.3,
+   0
+  ],
+  "m_cell_phone_listen_01": [
+   37.6,
+   0
+  ],
+  "m_cell_phone_talk_01": [
+   31.9,
+   0
+  ],
+  "m_cell_phone_textmessage": [
+   34.47,
+   0
+  ],
+  "m_cheer_01": [
+   24.63,
+   0
+  ],
+  "m_cheer_03": [
+   4.2,
+   0
+  ],
+  "m_cheer_04": [
+   6.73,
+   0
+  ],
+  "m_cheer_05": [
+   6.33,
+   0
+  ],
+  "m_claphands_01": [
+   7.0,
+   0
+  ],
+  "m_claphands_02": [
+   14.0,
+   0
+  ],
+  "m_crouch_gestic": [
+   10.87,
+   0
+  ],
+  "m_crouch_idle": [
+   6.87,
+   0
+  ],
+  "m_dancing_aggressive": [
+   25.83,
+   0
+  ],
+  "m_dancing_cool": [
+   29.47,
+   0
+  ],
+  "m_dancing_neutral": [
+   21.5,
+   0
+  ],
+  "m_dancing_silly": [
+   25.93,
+   0
+  ],
+  "m_documentfile_idle": [
+   34.0,
+   0
+  ],
+  "m_documents_check": [
+   16.1,
+   0
+  ],
+  "m_documents_idle": [
+   26.9,
+   0
+  ],
+  "m_documents_in": [
+   3.67,
+   0.11
+  ],
+  "m_documents_note": [
+   10.07,
+   0
+  ],
+  "m_documents_out": [
+   4.0,
+   0.11
+  ],
+  "m_documents_take": [
+   5.0,
+   0
+  ],
+  "m_drink_drinking": [
+   35.0,
+   0
+  ],
+  "m_drink_idle": [
+   31.4,
+   0
+  ],
+  "m_drunk_gestic_01": [
+   72.0,
+   0
+  ],
+  "m_drunk_gestic_02": [
+   31.93,
+   0
+  ],
+  "m_gestic_laugh_extreme": [
+   19.33,
+   0
+  ],
+  "m_gestic_laugh_loud": [
+   16.57,
+   0
+  ],
+  "m_gestic_laugh_low": [
+   11.23,
+   0
+  ],
+  "m_gestic_listen_accept_01": [
+   3.7,
+   0
+  ],
+  "m_gestic_listen_accept_02": [
+   2.33,
+   0
+  ],
+  "m_gestic_listen_accept_03": [
+   3.27,
+   0
+  ],
+  "m_gestic_listen_accept_04": [
+   3.87,
+   0
+  ],
+  "m_gestic_listen_accept_05": [
+   9.67,
+   0
+  ],
+  "m_gestic_listen_angry_01": [
+   30.67,
+   0
+  ],
+  "m_gestic_listen_deny_01": [
+   3.0,
+   0
+  ],
+  "m_gestic_listen_deny_02": [
+   3.33,
+   0
+  ],
+  "m_gestic_listen_deny_03": [
+   4.17,
+   0
+  ],
+  "m_gestic_listen_deny_04": [
+   2.37,
+   0
+  ],
+  "m_gestic_listen_deny_05": [
+   3.33,
+   0
+  ],
+  "m_gestic_listen_deny_06": [
+   14.77,
+   0
+  ],
+  "m_gestic_listen_excited_01": [
+   27.67,
+   0
+  ],
+  "m_gestic_listen_left_01": [
+   25.0,
+   0
+  ],
+  "m_gestic_listen_nervous_01": [
+   31.63,
+   0
+  ],
+  "m_gestic_listen_neutral_01": [
+   32.53,
+   0
+  ],
+  "m_gestic_listen_neutral_02": [
+   24.53,
+   0
+  ],
+  "m_gestic_listen_neutral_03": [
+   30.53,
+   0
+  ],
+  "m_gestic_listen_relaxed_01": [
+   35.83,
+   0
+  ],
+  "m_gestic_listen_right_01": [
+   31.13,
+   0
+  ],
+  "m_gestic_listen_sad_01": [
+   32.53,
+   0
+  ],
+  "m_gestic_presentation_left_01": [
+   22.37,
+   0
+  ],
+  "m_gestic_presentation_right_01": [
+   25.1,
+   0
+  ],
+  "m_gestic_shrug_01": [
+   1.83,
+   0
+  ],
+  "m_gestic_shrug_02": [
+   3.43,
+   0
+  ],
+  "m_gestic_talk_cool": [
+   45.67,
+   0
+  ],
+  "m_gestic_talk_excited_01": [
+   26.53,
+   0
+  ],
+  "m_gestic_talk_left_01": [
+   29.67,
+   0
+  ],
+  "m_gestic_talk_nervous_01": [
+   25.9,
+   0
+  ],
+  "m_gestic_talk_neutral_01": [
+   35.57,
+   0
+  ],
+  "m_gestic_talk_neutral_02": [
+   44.4,
+   0
+  ],
+  "m_gestic_talk_neutral_03": [
+   64.77,
+   0
+  ],
+  "m_gestic_talk_relaxed_01": [
+   32.33,
+   0
+  ],
+  "m_gestic_talk_relaxed_02": [
+   27.4,
+   0
+  ],
+  "m_gestic_talk_right_01": [
+   29.13,
+   0
+  ],
+  "m_gestic_talk_sad_01": [
+   32.33,
+   0
+  ],
+  "m_gestic_thoughtful_01": [
+   13.5,
+   0
+  ],
+  "m_headphones_idle": [
+   25.7,
+   0
+  ],
+  "m_hold_bag_idle": [
+   35.43,
+   0
+  ],
+  "m_idle_angry_01": [
+   28.33,
+   0
+  ],
+  "m_idle_angry_02": [
+   16.83,
+   0
+  ],
+  "m_idle_breathe_01": [
+   2.73,
+   0
+  ],
+  "m_idle_breathe_02": [
+   10.0,
+   0
+  ],
+  "m_idle_breathe_03": [
+   16.7,
+   0
+  ],
+  "m_idle_cough_01": [
+   3.67,
+   0
+  ],
+  "m_idle_cough_02": [
+   4.63,
+   0
+  ],
+  "m_idle_drunk_01": [
+   43.63,
+   0
+  ],
+  "m_idle_drunk_02": [
+   47.77,
+   0
+  ],
+  "m_idle_dust_01": [
+   5.5,
+   0
+  ],
+  "m_idle_dust_02": [
+   5.5,
+   0
+  ],
+  "m_idle_look_around_01": [
+   4.63,
+   0
+  ],
+  "m_idle_look_around_02": [
+   4.5,
+   0
+  ],
+  "m_idle_look_around_03": [
+   11.87,
+   0
+  ],
+  "m_idle_nervous_01": [
+   30.9,
+   0
+  ],
+  "m_idle_nervous_02": [
+   51.07,
+   0
+  ],
+  "m_idle_nervous_03": [
+   14.27,
+   0
+  ],
+  "m_idle_neutral_01": [
+   11.67,
+   0
+  ],
+  "m_idle_neutral_02": [
+   15.5,
+   0
+  ],
+  "m_idle_neutral_03": [
+   33.33,
+   0
+  ],
+  "m_idle_neutral_04": [
+   37.0,
+   0
+  ],
+  "m_idle_neutral_05": [
+   34.53,
+   0
+  ],
+  "m_idle_neutral_06": [
+   32.23,
+   0
+  ],
+  "m_idle_neutral_07": [
+   30.33,
+   0
+  ],
+  "m_idle_neutral_08": [
+   51.2,
+   0
+  ],
+  "m_idle_neutral_09": [
+   21.67,
+   0
+  ],
+  "m_idle_roll_head_01": [
+   7.67,
+   0
+  ],
+  "m_idle_scratch_head_01": [
+   4.97,
+   0
+  ],
+  "m_idle_scratch_head_02": [
+   4.3,
+   0
+  ],
+  "m_idle_shake_arms_01": [
+   3.67,
+   0
+  ],
+  "m_idle_shake_leg_01": [
+   4.47,
+   0
+  ],
+  "m_idle_stretch_arms_01": [
+   6.63,
+   0
+  ],
+  "m_idle_touch_face_01": [
+   5.97,
+   0
+  ],
+  "m_idle_touch_face_02": [
+   9.63,
+   0
+  ],
+  "m_idle_touch_hair_01": [
+   5.0,
+   0
+  ],
+  "m_idle_waiting_01": [
+   47.0,
+   0
+  ],
+  "m_idle_waiting_02": [
+   34.13,
+   0
+  ],
+  "m_idle_yawn_01": [
+   9.23,
+   0
+  ],
+  "m_invite_sit": [
+   4.33,
+   0
+  ],
+  "m_knock_door": [
+   8.0,
+   0
+  ],
+  "m_listen_door": [
+   8.33,
+   0
+  ],
+  "m_moderate_01": [
+   36.5,
+   0
+  ],
+  "m_moderate_02": [
+   25.73,
+   0
+  ],
+  "m_newspaper_arm_idle": [
+   35.27,
+   0
+  ],
+  "m_newspaper_hand_idle": [
+   31.4,
+   0
+  ],
+  "m_sit_chair_breathe_01": [
+   12.7,
+   0
+  ],
+  "m_sit_chair_gestic_shrug_01": [
+   3.0,
+   0
+  ],
+  "m_sit_chair_gestic_shrug_02": [
+   3.33,
+   0
+  ],
+  "m_sit_chair_gestic_thoughtful": [
+   16.33,
+   0
+  ],
+  "m_sit_chair_idle_cough": [
+   5.2,
+   0
+  ],
+  "m_sit_chair_idle_dust": [
+   8.53,
+   0
+  ],
+  "m_sit_chair_idle_look_around": [
+   8.67,
+   0
+  ],
+  "m_sit_chair_idle_nervous_01": [
+   44.47,
+   0
+  ],
+  "m_sit_chair_idle_neutral_01": [
+   36.1,
+   0
+  ],
+  "m_sit_chair_idle_neutral_02": [
+   39.27,
+   0
+  ],
+  "m_sit_chair_idle_relaxed_01": [
+   36.4,
+   0
+  ],
+  "m_sit_chair_idle_roll_head": [
+   9.93,
+   0
+  ],
+  "m_sit_chair_idle_scratch_head": [
+   6.43,
+   0
+  ],
+  "m_sit_chair_idle_touch_face": [
+   7.2,
+   0
+  ],
+  "m_sit_chair_idle_touch_hair": [
+   7.33,
+   0
+  ],
+  "m_sit_chair_idle_waiting_01": [
+   51.07,
+   0
+  ],
+  "m_sit_chair_idle_waiting_02": [
+   48.23,
+   0
+  ],
+  "m_sit_chair_idle_yawn": [
+   7.67,
+   0
+  ],
+  "m_sit_table_breathe_01": [
+   12.7,
+   0
+  ],
+  "m_sit_table_gestic_shrug_01": [
+   3.5,
+   0
+  ],
+  "m_sit_table_gestic_shrug_02": [
+   3.97,
+   0
+  ],
+  "m_sit_table_gestic_thoughtful": [
+   16.67,
+   0
+  ],
+  "m_sit_table_idle_cough": [
+   4.03,
+   0
+  ],
+  "m_sit_table_idle_dust": [
+   9.37,
+   0
+  ],
+  "m_sit_table_idle_look_around": [
+   8.67,
+   0
+  ],
+  "m_sit_table_idle_nervous_01": [
+   33.97,
+   0
+  ],
+  "m_sit_table_idle_neutral_01": [
+   45.7,
+   0
+  ],
+  "m_sit_table_idle_neutral_02": [
+   36.43,
+   0
+  ],
+  "m_sit_table_idle_relaxed_01": [
+   44.33,
+   0
+  ],
+  "m_sit_table_idle_roll_head": [
+   8.2,
+   0
+  ],
+  "m_sit_table_idle_scratch_head": [
+   9.47,
+   0
+  ],
+  "m_sit_table_idle_touch_face": [
+   7.5,
+   0
+  ],
+  "m_sit_table_idle_touch_hair": [
+   8.4,
+   0
+  ],
+  "m_sit_table_idle_waiting_01": [
+   32.6,
+   0
+  ],
+  "m_sit_table_idle_yawn": [
+   6.4,
+   0
+  ],
+  "m_take_picture": [
+   8.5,
+   0
+  ],
+  "m_trolley_idle": [
+   32.27,
+   0
+  ],
+  "m_try_door_inwards": [
+   6.2,
+   0
+  ],
+  "m_try_door_outwards": [
+   6.2,
+   0
+  ],
+  "m_umbrella_idle_01": [
+   42.13,
+   0
+  ],
+  "m_umbrella_idle_02": [
+   31.4,
+   0
+  ],
+  "m_wave_01": [
+   2.83,
+   0
+  ],
+  "m_wave_02": [
+   6.2,
+   0
+  ],
+  "m_work_mid": [
+   11.63,
+   0
+  ],
+  "m_work_table": [
+   11.3,
+   0
+  ],
+  "f_run_extremefemale": [
+   26.4,
+   80.11
+  ],
+  "f_run_fast_01": [
+   26.6,
+   143.07
+  ],
+  "f_run_funny_01": [
+   26.6,
+   59.62
+  ],
+  "f_run_funny_02": [
+   26.0,
+   56.35
+  ],
+  "f_run_injured": [
+   26.07,
+   69.35
+  ],
+  "f_run_neutral": [
+   26.67,
+   84.19
+  ],
+  "f_run_neutral_01": [
+   26.07,
+   72.08
+  ],
+  "f_run_neutral_02": [
+   26.67,
+   73.06
+  ],
+  "f_run_slow_01": [
+   26.67,
+   60.52
+  ],
+  "f_run_slow_02": [
+   26.4,
+   50.32
+  ],
+  "f_run_start": [
+   1.07,
+   0.93
+  ],
+  "f_run_stop": [
+   1.67,
+   3.06
+  ],
+  "f_run_to_walk": [
+   1.77,
+   4.33
+  ],
+  "f_walk_bruised": [
+   26.87,
+   35.05
+  ],
+  "f_walk_cool_01": [
+   26.67,
+   23.46
+  ],
+  "f_walk_cool_02": [
+   26.67,
+   18.74
+  ],
+  "f_walk_drunk": [
+   26.0,
+   23.51
+  ],
+  "f_walk_extremefemale": [
+   26.0,
+   44.7
+  ],
+  "f_walk_fast_01": [
+   26.87,
+   41.12
+  ],
+  "f_walk_fast_02": [
+   26.13,
+   50.12
+  ],
+  "f_walk_fast_03": [
+   26.67,
+   45.0
+  ],
+  "f_walk_funny_01": [
+   26.6,
+   22.5
+  ],
+  "f_walk_funny_02": [
+   26.1,
+   36.4
+  ],
+  "f_walk_injured": [
+   26.07,
+   29.89
+  ],
+  "f_walk_neutral": [
+   27.13,
+   35.13
+  ],
+  "f_walk_neutral_01": [
+   26.4,
+   32.04
+  ],
+  "f_walk_neutral_02": [
+   27.13,
+   35.87
+  ],
+  "f_walk_neutral_03": [
+   27.33,
+   25.55
+  ],
+  "f_walk_neutral_04": [
+   27.13,
+   35.13
+  ],
+  "f_walk_self-assured": [
+   26.4,
+   30.46
+  ],
+  "f_walk_slow_01": [
+   27.0,
+   23.96
+  ],
+  "f_walk_slow_02": [
+   27.33,
+   25.63
+  ],
+  "f_walk_start": [
+   0.93,
+   0.77
+  ],
+  "f_walk_stop": [
+   1.77,
+   0.67
+  ],
+  "f_walk_stroll_01": [
+   26.6,
+   24.64
+  ],
+  "f_walk_stroll_02": [
+   26.0,
+   13.21
+  ],
+  "f_walk_to_run": [
+   1.97,
+   4.05
+  ],
+  "m_cheer_02": [
+   22.83,
+   0
+  ],
+  "m_crouch_in": [
+   4.5,
+   0.19
+  ],
+  "m_crouch_out": [
+   4.5,
+   0.19
+  ],
+  "m_run_fast_01": [
+   26.4,
+   154.16
+  ],
+  "m_run_fast_02": [
+   26.13,
+   154.47
+  ],
+  "m_run_funny_02": [
+   26.6,
+   93.21
+  ],
+  "m_run_injured": [
+   26.0,
+   89.75
+  ],
+  "m_run_neutral": [
+   26.07,
+   80.15
+  ],
+  "m_run_neutral_01": [
+   26.4,
+   76.02
+  ],
+  "m_run_neutral_02": [
+   26.07,
+   80.15
+  ],
+  "m_run_slow_01": [
+   26.07,
+   62.84
+  ],
+  "m_run_slow_02": [
+   26.4,
+   67.03
+  ],
+  "m_run_start": [
+   0.63,
+   0.57
+  ],
+  "m_run_stop": [
+   1.27,
+   1.63
+  ],
+  "m_run_to_walk": [
+   0.8,
+   2.09
+  ],
+  "m_walk_bruised": [
+   27.87,
+   19.87
+  ],
+  "m_walk_cool_01": [
+   26.6,
+   27.88
+  ],
+  "m_walk_cool_02": [
+   26.07,
+   34.82
+  ],
+  "m_walk_drunk": [
+   27.5,
+   22.44
+  ],
+  "m_walk_fast_01": [
+   26.67,
+   39.88
+  ],
+  "m_walk_fast_02": [
+   26.1,
+   52.28
+  ],
+  "m_walk_funny_01": [
+   26.67,
+   23.41
+  ],
+  "m_walk_funny_02": [
+   26.87,
+   32.72
+  ],
+  "m_walk_neutral": [
+   26.67,
+   37.4
+  ],
+  "m_walk_neutral_01": [
+   26.4,
+   26.71
+  ],
+  "m_walk_neutral_02": [
+   26.67,
+   35.96
+  ],
+  "m_walk_neutral_03": [
+   26.67,
+   37.4
+  ],
+  "m_walk_slow_01": [
+   26.4,
+   21.67
+  ],
+  "m_walk_slow_02": [
+   26.6,
+   23.46
+  ],
+  "m_walk_start": [
+   0.97,
+   0.61
+  ],
+  "m_walk_stop": [
+   2.0,
+   1.39
+  ],
+  "m_walk_stroll_01": [
+   26.63,
+   18.46
+  ],
+  "m_walk_stroll_02": [
+   27.5,
+   16.28
+  ],
+  "m_walk_to_run": [
+   0.93,
+   1.64
+  ],
+  "f_cell_phone_talk_01": [
+   41.17,
+   0
+  ],
+  "f_cell_phone_talk_02": [
+   34.4,
+   0
+  ],
+  "f_gestic_presentation_left_02": [
+   36.87,
+   0
+  ],
+  "f_gestic_presentation_right_02": [
+   27.83,
+   0
+  ],
+  "f_gestic_talk_angry_02": [
+   34.87,
+   0
+  ],
+  "f_gestic_talk_neutral_04": [
+   33.2,
+   0
+  ],
+  "f_gestic_talk_neutral_05": [
+   32.57,
+   0
+  ],
+  "f_idle_angry_02": [
+   38.33,
+   0
+  ],
+  "f_idle_waiting_02": [
+   51.8,
+   0
+  ],
+  "f_sit_down_chair_01": [
+   4.9,
+   0.45
+  ],
+  "f_sit_down_chair_02": [
+   4.07,
+   0.8
+  ],
+  "f_sit_down_chair_left": [
+   4.17,
+   0.62
+  ],
+  "f_sit_down_chair_right": [
+   4.0,
+   0.78
+  ],
+  "f_sit_down_table_left": [
+   4.97,
+   0.65
+  ],
+  "f_sit_down_table_right": [
+   5.8,
+   0.68
+  ],
+  "f_sit_stand_up_chair_01": [
+   3.33,
+   0.4
+  ],
+  "f_sit_stand_up_chair_left": [
+   4.67,
+   0.55
+  ],
+  "f_sit_stand_up_chair_right": [
+   3.63,
+   0.53
+  ],
+  "f_sit_stand_up_table_left": [
+   5.07,
+   0.42
+  ],
+  "f_sit_stand_up_table_right": [
+   4.03,
+   0.64
+  ],
+  "f_social_loafing_left": [
+   59.7,
+   7.71
+  ],
+  "f_social_loafing_right": [
+   88.33,
+   7.78
+  ],
+  "f_turn_left_120": [
+   1.67,
+   0.13
+  ],
+  "f_turn_left_120_to_walk": [
+   2.03,
+   0.19
+  ],
+  "f_turn_left_180": [
+   1.87,
+   0.06
+  ],
+  "f_turn_left_180_to_walk": [
+   1.7,
+   0.74
+  ],
+  "f_turn_left_60": [
+   1.13,
+   0.1
+  ],
+  "f_turn_left_60_to_walk": [
+   1.57,
+   0.32
+  ],
+  "f_turn_left_90": [
+   2.33,
+   0.06
+  ],
+  "f_turn_right_120": [
+   1.53,
+   0.2
+  ],
+  "f_turn_right_120_to_walk": [
+   1.03,
+   0.2
+  ],
+  "f_turn_right_180": [
+   1.73,
+   0.09
+  ],
+  "f_turn_right_180_to_walk": [
+   1.3,
+   0.05
+  ],
+  "f_turn_right_60": [
+   1.33,
+   0.07
+  ],
+  "f_turn_right_60_to_walk": [
+   0.77,
+   0.11
+  ],
+  "f_turn_right_90": [
+   2.33,
+   0.16
+  ],
+  "f_waiting_walk": [
+   62.7,
+   0
+  ],
+  "m_cell_phone_talk_02": [
+   28.47,
+   0
+  ],
+  "m_dancing_sexy": [
+   27.17,
+   0
+  ],
+  "m_gestic_presentation_left_02": [
+   28.0,
+   0
+  ],
+  "m_gestic_presentation_right_02": [
+   33.57,
+   0
+  ],
+  "m_gestic_talk_angry_01": [
+   39.27,
+   0
+  ],
+  "m_gestic_talk_angry_02": [
+   33.2,
+   0
+  ],
+  "m_gestic_talk_excited_02": [
+   46.2,
+   0
+  ],
+  "m_gestic_talk_neutral_04": [
+   52.43,
+   0
+  ],
+  "m_gestic_talk_neutral_05": [
+   33.87,
+   0
+  ],
+  "m_gestic_talk_self_assured_01": [
+   57.5,
+   0
+  ],
+  "m_gestic_talk_self_assured_02": [
+   45.83,
+   0
+  ],
+  "m_sit_down_chair_01": [
+   2.9,
+   0.46
+  ],
+  "m_sit_down_chair_02": [
+   4.33,
+   0.48
+  ],
+  "m_sit_down_chair_left": [
+   3.9,
+   0.65
+  ],
+  "m_sit_down_chair_right": [
+   4.1,
+   0.6
+  ],
+  "m_sit_down_table_left": [
+   4.2,
+   0.65
+  ],
+  "m_sit_down_table_right": [
+   3.6,
+   0.68
+  ],
+  "m_sit_stand_up_chair_01": [
+   2.5,
+   0.42
+  ],
+  "m_sit_stand_up_chair_left": [
+   3.17,
+   0.54
+  ],
+  "m_sit_stand_up_chair_right": [
+   3.17,
+   0.47
+  ],
+  "m_sit_stand_up_table_left": [
+   3.4,
+   0.61
+  ],
+  "m_sit_stand_up_table_right": [
+   3.17,
+   0.54
+  ],
+  "m_turn_left_120": [
+   1.63,
+   0
+  ],
+  "m_turn_left_120_to_walk": [
+   1.53,
+   0.74
+  ],
+  "m_turn_left_180": [
+   2.43,
+   0
+  ],
+  "m_turn_left_180_to_walk": [
+   1.63,
+   1.04
+  ],
+  "m_turn_left_60": [
+   1.67,
+   0
+  ],
+  "m_turn_left_60_to_walk": [
+   1.2,
+   0.53
+  ],
+  "m_turn_left_90": [
+   2.33,
+   0
+  ],
+  "m_turn_right_120": [
+   2.17,
+   0
+  ],
+  "m_turn_right_120_to_walk": [
+   0.97,
+   0.29
+  ],
+  "m_turn_right_180": [
+   2.37,
+   0.07
+  ],
+  "m_turn_right_180_to_walk": [
+   2.07,
+   0.35
+  ],
+  "m_turn_right_60": [
+   1.33,
+   0.07
+  ],
+  "m_turn_right_60_to_walk": [
+   1.3,
+   0.28
+  ],
+  "m_turn_right_90": [
+   2.17,
+   0
+  ],
+  "m_waiting_walk": [
+   33.5,
+   0
+  ]
+ }
+}
